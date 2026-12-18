@@ -9,7 +9,7 @@
 	<title>The Collections — The Interior Aura</title>
 	<meta
 		name="description"
-		content="Four surface collections — flooring, walls, ceilings, carpets & textiles — sourced and crafted by hand in Gurugram, India."
+		content="Four surface collections — flooring, walls, ceilings, carpets & textiles — carefully sourced from trusted makers, in Gurugram, India."
 	/>
 </svelte:head>
 

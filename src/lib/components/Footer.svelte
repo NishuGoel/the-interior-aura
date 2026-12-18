@@ -12,7 +12,7 @@
 				<p>
 					{$t(
 						'foot.brandp',
-						'Interior surfaces, considered — sourced and crafted by hand in India.'
+						'Interior surfaces, considered — carefully sourced from trusted makers, expertly fitted.'
 					)}
 				</p>
 			</div>

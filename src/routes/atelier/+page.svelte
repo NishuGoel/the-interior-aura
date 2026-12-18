@@ -9,7 +9,7 @@
 	<title>The Studio — The Interior Aura</title>
 	<meta
 		name="description"
-		content="The Interior Aura studio in Gurugram, India — where interior surfaces are sourced, finished and quality-checked by hand."
+		content="The Interior Aura studio in Gurugram, India — where interior surfaces are sourced, selected and quality-checked."
 	/>
 </svelte:head>
 
@@ -21,7 +21,7 @@
 		<p class="lede">
 			{$t(
 				'at.p1',
-				'Our workshop in Gurugram holds the knowledge that machines and marketplaces flatten — how a finish wears, how a pattern sits on a wall, how to make the ornate feel effortless. It is the freedom to make something considered, and the discipline to make it well.'
+				'Our studio in Gurugram holds the knowledge that marketplaces flatten — how a finish wears, how a pattern sits on a wall, how to make the ornate feel effortless. It is the freedom to choose something considered, and the discipline to fit it well.'
 			)}
 		</p>
 	</div>
@@ -40,15 +40,15 @@
 					/>
 					<div class="shade" aria-hidden="true"></div>
 					<span class="plno">{$t('at.pl', 'Pl. 06 — The Studio, Gurugram')}</span>
-					<span class="cap">{$t('at.cap', 'Where surfaces are sourced and finished by hand.')}</span>
+					<span class="cap">{$t('at.cap', 'Where surfaces are sourced, selected and checked.')}</span>
 				</div>
 			</div>
 			<div use:reveal>
-				<h2>{$t('at.h2.1', 'Made by hand,')}<br />{$t('at.h2.2', 'by people who know the material.')}</h2>
+				<h2>{$t('at.h2.1', 'Chosen with care,')}<br />{$t('at.h2.2', 'by people who know the material.')}</h2>
 				<p>
 					{$t(
 						'at.p2',
-						'From that single studio we source, finish and quality-check every surface before it leaves — for homes across India, and ready for the world beyond.'
+						'From that single studio we source, select and quality-check every surface before it reaches you — for homes across India, and ready for the world beyond.'
 					)}
 				</p>
 				<p>

@@ -6,7 +6,7 @@ export const company = {
 	name: 'The Interior Aura',
 	tagline: 'Surfaces, considered',
 	description:
-		'Interior surfaces, considered — flooring, walls, ceilings and soft layers, sourced and crafted by hand in India.',
+		'Interior surfaces, considered — flooring, walls, ceilings and soft layers, carefully sourced from trusted makers and expertly fitted.',
 	established: 2022,
 	address: {
 		full: 'Tek Chand Nagar, Service lane, Sec 104, Dwarka Expressway, Gurugram'

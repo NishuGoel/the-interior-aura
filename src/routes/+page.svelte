@@ -9,7 +9,7 @@
 	<title>The Interior Aura — Surfaces, considered</title>
 	<meta
 		name="description"
-		content="The Interior Aura — interior surfaces, considered. Flooring, walls, ceilings and soft layers, sourced and crafted by hand in India."
+		content="The Interior Aura — interior surfaces, considered. Flooring, walls, ceilings and soft layers, carefully sourced from trusted makers and expertly fitted."
 	/>
 </svelte:head>
 
@@ -28,7 +28,7 @@
 				<p class="lede">
 					{$t(
 						'hero.lede',
-						"We make the surfaces that hold it — flooring, walls, ceilings and the soft layer — sourced and crafted by hand in India, finished to the standard of the world's most considered interiors."
+						"We bring you the surfaces that hold it — flooring, walls, ceilings and the soft layer — carefully sourced from trusted makers and fitted to the standard of the world's most considered interiors."
 					)}
 				</p>
 				<div class="hero-actions">
@@ -52,8 +52,8 @@
 <div class="prov">
 	<div class="wrap">
 		<div class="row">
-			<span>{$t('prov.1.pre', 'Sourced & crafted in')} <b>{$t('prov.1.b', 'India')}</b></span>
-			<span>{$t('prov.2.pre', 'Made & finished')} <b>{$t('prov.2.b', 'by hand')}</b></span>
+			<span>{$t('prov.1.pre', 'Sourced from')} <b>{$t('prov.1.b', 'trusted makers')}</b></span>
+			<span>{$t('prov.2.pre', 'Chosen for')} <b>{$t('prov.2.b', 'quality')}</b></span>
 			<span>{$t('prov.3.pre', 'Delivered & fitted')} <b>{$t('prov.3.b', 'with care')}</b></span>
 			<span>{$t('prov.4.pre', 'Made')} <b>{$t('prov.4.b', 'to travel')}</b></span>
 		</div>
@@ -197,24 +197,24 @@
 					<img class="scene" src="{base}{atelierImage}" alt="Carpet being fitted by The Interior Aura team" loading="lazy" />
 					<div class="shade" aria-hidden="true"></div>
 					<span class="plno">{$t('at.pl', 'Pl. 06 — The Studio, Gurugram')}</span>
-					<span class="cap">{$t('at.cap', 'Where surfaces are sourced and finished by hand.')}</span>
+					<span class="cap">{$t('at.cap', 'Where surfaces are sourced, selected and checked.')}</span>
 				</div>
 			</div>
 			<div use:reveal>
 				<span class="eyebrow" style="display:block;margin-bottom:20px;"
 					>{$t('at.eyebrow', 'The Studio · Gurugram, India')}</span
 				>
-				<h2>{$t('at.h2.1', 'Made by hand,')}<br />{$t('at.h2.2', 'by people who know the material.')}</h2>
+				<h2>{$t('at.h2.1', 'Chosen with care,')}<br />{$t('at.h2.2', 'by people who know the material.')}</h2>
 				<p>
 					{$t(
 						'at.p1',
-						'Our workshop in Gurugram holds the knowledge that machines and marketplaces flatten — how a finish wears, how a pattern sits on a wall, how to make the ornate feel effortless. It is the freedom to make something considered, and the discipline to make it well.'
+						'Our studio in Gurugram holds the knowledge that marketplaces flatten — how a finish wears, how a pattern sits on a wall, how to make the ornate feel effortless. It is the freedom to choose something considered, and the discipline to fit it well.'
 					)}
 				</p>
 				<p>
 					{$t(
 						'at.p2',
-						'From that single studio we source, finish and quality-check every surface before it leaves — for homes across India, and ready for the world beyond.'
+						'From that single studio we source, select and quality-check every surface before it reaches you — for homes across India, and ready for the world beyond.'
 					)}
 				</p>
 				<div class="marks">
@@ -239,7 +239,7 @@
 			<p>
 				{$t(
 					'ft.p',
-					"Hand-finished panelling, jewel-toned papers and gilded detail drawn from India's decorative traditions — re-cut for the proportion and restraint a modern room asks for. Opulence you can actually live in."
+					"Richly finished panelling, jewel-toned papers and gilded detail drawn from India's decorative traditions — re-cut for the proportion and restraint a modern room asks for. Opulence you can actually live in."
 				)}
 			</p>
 			<a href="{base}/enquire" class="btn btn-solid">{$t('ft.cta', 'Request the lookbook')}</a>
