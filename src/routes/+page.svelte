@@ -19,7 +19,7 @@
 	<div class="wrap">
 		<div class="grid">
 			<div>
-				<span class="eyebrow">{$t('hero.eyebrow', 'Interior surfaces · Atelier since 2022')}</span>
+				<span class="eyebrow">{$t('hero.eyebrow', 'Interior surfaces · Studio since 2022')}</span>
 				{#if $t('hero.h1.pre', 'Every room') === 'Every room'}
 					<h1>Every room<br />has an <em>aura</em>.</h1>
 				{:else}
@@ -187,7 +187,7 @@
 	</div>
 </section>
 
-<!-- The Atelier -->
+<!-- The Studio -->
 <section class="section atelier" id="atelier">
 	<div class="aura" aria-hidden="true" style="opacity:.6;"></div>
 	<div class="wrap">
@@ -196,13 +196,13 @@
 				<div class="plate">
 					<img class="scene" src="{base}{atelierImage}" alt="Carpet being fitted by The Interior Aura team" loading="lazy" />
 					<div class="shade" aria-hidden="true"></div>
-					<span class="plno">{$t('at.pl', 'Pl. 06 — The Atelier, Gurugram')}</span>
+					<span class="plno">{$t('at.pl', 'Pl. 06 — The Studio, Gurugram')}</span>
 					<span class="cap">{$t('at.cap', 'Where surfaces are sourced and finished by hand.')}</span>
 				</div>
 			</div>
 			<div use:reveal>
 				<span class="eyebrow" style="display:block;margin-bottom:20px;"
-					>{$t('at.eyebrow', 'The Atelier · Gurugram, India')}</span
+					>{$t('at.eyebrow', 'The Studio · Gurugram, India')}</span
 				>
 				<h2>{$t('at.h2.1', 'Made by hand,')}<br />{$t('at.h2.2', 'by people who know the material.')}</h2>
 				<p>
@@ -214,11 +214,11 @@
 				<p>
 					{$t(
 						'at.p2',
-						'From that single atelier we source, finish and quality-check every surface before it leaves — for homes across India, and ready for the world beyond.'
+						'From that single studio we source, finish and quality-check every surface before it leaves — for homes across India, and ready for the world beyond.'
 					)}
 				</p>
 				<div class="marks">
-					<div class="m"><div class="k">2022</div><div class="l">{$t('at.m1', 'Atelier established')}</div></div>
+					<div class="m"><div class="k">2022</div><div class="l">{$t('at.m1', 'Studio established')}</div></div>
 					<div class="m"><div class="k">4</div><div class="l">{$t('at.m2', 'Surface collections')}</div></div>
 					<div class="m"><div class="k">∞</div><div class="l">{$t('at.m3', 'Bespoke, on request')}</div></div>
 				</div>
@@ -264,7 +264,7 @@
 				<p class="ans">
 					{$t(
 						'faq.a1',
-						'Across Gurgaon, Faridabad, Manesar, Sohna and the wider Delhi NCR — material and installation from one hand. For projects beyond India, write to hello@theinterioraura.com.'
+						'Across Gurgaon, Faridabad, Manesar, Sohna and the wider Delhi NCR — material and installation from one hand. For projects beyond India, write to theinterioraura@gmail.com.'
 					)}
 				</p>
 			</details>
@@ -309,7 +309,7 @@
 				<p class="ans">
 					{$t(
 						'faq.a6',
-						'Yes — we supply and fit for builders, designers and commercial projects. Write to hello@theinterioraura.com; we reply within two working days.'
+						'Yes — we supply and fit for builders, designers and commercial projects. Write to theinterioraura@gmail.com; we reply within two working days.'
 					)}
 				</p>
 			</details>

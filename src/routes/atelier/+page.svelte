@@ -6,18 +6,18 @@
 </script>
 
 <svelte:head>
-	<title>The Atelier — The Interior Aura</title>
+	<title>The Studio — The Interior Aura</title>
 	<meta
 		name="description"
-		content="The Interior Aura atelier in Gurugram, India — where interior surfaces are sourced, finished and quality-checked by hand."
+		content="The Interior Aura studio in Gurugram, India — where interior surfaces are sourced, finished and quality-checked by hand."
 	/>
 </svelte:head>
 
 <section class="page-hero">
 	<div class="aura" aria-hidden="true"></div>
 	<div class="wrap">
-		<span class="eyebrow">{$t('at.eyebrow', 'The Atelier · Gurugram, India')}</span>
-		<h1>{$t('atpage.pre', 'The')} <em>{$t('atpage.em', 'atelier')}</em>.</h1>
+		<span class="eyebrow">{$t('at.eyebrow', 'The Studio · Gurugram, India')}</span>
+		<h1>{$t('atpage.pre', 'The')} <em>{$t('atpage.em', 'studio')}</em>.</h1>
 		<p class="lede">
 			{$t(
 				'at.p1',
@@ -39,7 +39,7 @@
 						alt="Carpet being fitted by The Interior Aura team"
 					/>
 					<div class="shade" aria-hidden="true"></div>
-					<span class="plno">{$t('at.pl', 'Pl. 06 — The Atelier, Gurugram')}</span>
+					<span class="plno">{$t('at.pl', 'Pl. 06 — The Studio, Gurugram')}</span>
 					<span class="cap">{$t('at.cap', 'Where surfaces are sourced and finished by hand.')}</span>
 				</div>
 			</div>
@@ -48,7 +48,7 @@
 				<p>
 					{$t(
 						'at.p2',
-						'From that single atelier we source, finish and quality-check every surface before it leaves — for homes across India, and ready for the world beyond.'
+						'From that single studio we source, finish and quality-check every surface before it leaves — for homes across India, and ready for the world beyond.'
 					)}
 				</p>
 				<p>
@@ -58,7 +58,7 @@
 					)}
 				</p>
 				<div class="marks">
-					<div class="m"><div class="k">2022</div><div class="l">{$t('at.m1', 'Atelier established')}</div></div>
+					<div class="m"><div class="k">2022</div><div class="l">{$t('at.m1', 'Studio established')}</div></div>
 					<div class="m"><div class="k">4</div><div class="l">{$t('at.m2', 'Surface collections')}</div></div>
 					<div class="m"><div class="k">∞</div><div class="l">{$t('at.m3', 'Bespoke, on request')}</div></div>
 				</div>
@@ -106,7 +106,7 @@
 				<span>{$t('fact.nature.v', 'Wholesale house & retailer of interior surfaces')}</span>
 				<span style="letter-spacing:.18em;text-transform:uppercase;font-size:11px;color:var(--bronze);">{$t('fact.est', 'Established')}</span>
 				<span>{company.established}</span>
-				<span style="letter-spacing:.18em;text-transform:uppercase;font-size:11px;color:var(--bronze);">{$t('fact.atelier', 'Atelier')}</span>
+				<span style="letter-spacing:.18em;text-transform:uppercase;font-size:11px;color:var(--bronze);">{$t('fact.atelier', 'Studio')}</span>
 				<span>{company.address.full}</span>
 				<span style="letter-spacing:.18em;text-transform:uppercase;font-size:11px;color:var(--bronze);">GST</span>
 				<span>{company.gst}</span>

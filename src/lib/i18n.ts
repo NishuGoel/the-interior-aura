@@ -85,7 +85,6 @@ const dict: Record<Lang, Record<string, string>> = {
 		'enq.intro':
 			'Erzählen Sie uns vom Raum und vom Gefühl, das Sie suchen. Wir melden uns mit Mustern, Beratung und einer ehrlichen Einschätzung — ob für eine einzelne Wand oder ein ganzes Zuhause.',
 		'enq.role1': 'Indien · Atelier & Bestellungen',
-		'enq.addr1': 'The Interior Aura, Sector 7 Extension, Gurugram, Haryana 122006, Indien',
 		'enq.role2': 'Projekte & internationale Anfragen',
 		'enq.studio': 'Das Studio',
 		'enq.studiodesc': 'Für Handel, größere Projekte und Lieferung über Indien hinaus.',
@@ -176,7 +175,7 @@ const dict: Record<Lang, Record<string, string>> = {
 		'faq.h2': 'Fragen, ehrlich beantwortet.',
 		'faq.q1': 'Wo liefern und verlegen Sie?',
 		'faq.a1':
-			'In Gurgaon, Faridabad, Manesar, Sohna und im gesamten Raum Delhi NCR — Material und Verlegung aus einer Hand. Für Projekte außerhalb Indiens schreiben Sie an hello@theinterioraura.com.',
+			'In Gurgaon, Faridabad, Manesar, Sohna und im gesamten Raum Delhi NCR — Material und Verlegung aus einer Hand. Für Projekte außerhalb Indiens schreiben Sie an theinterioraura@gmail.com.',
 		'faq.q2': 'Ist die Musterberatung wirklich kostenlos?',
 		'faq.a2':
 			'Ja. Wir kommen mit physischen Mustern zu Ihnen nach Hause oder ins Büro — Sie beurteilen das Material im Raum, in dem es leben wird. Ohne Kosten, ohne Verpflichtung.',
@@ -191,7 +190,7 @@ const dict: Record<Lang, Record<string, string>> = {
 			'Ja — bedruckte Tapeten nach Ihrem Motiv, gestaltete Decken, Heritage-Paneele. Ein Foto oder eine Skizze genügt als Anfang.',
 		'faq.q6': 'Arbeiten Sie mit Händlern und Projekten?',
 		'faq.a6':
-			'Ja, wir beliefern Bauträger, Innenarchitekten und Gewerbeprojekte. Schreiben Sie an hello@theinterioraura.com — wir antworten innerhalb von zwei Werktagen.'
+			'Ja, wir beliefern Bauträger, Innenarchitekten und Gewerbeprojekte. Schreiben Sie an theinterioraura@gmail.com — wir antworten innerhalb von zwei Werktagen.'
 	}
 };
 

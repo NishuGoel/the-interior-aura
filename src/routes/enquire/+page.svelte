@@ -56,7 +56,7 @@
 		<div class="enquire-grid">
 			<div>
 				<div class="contact-card" style="margin-top:0;">
-					<span class="role">{$t('enq.role1', 'India · Atelier & orders')}</span>
+					<span class="role">{$t('enq.role1', 'India · Studio & orders')}</span>
 					<h3>{company.contactPerson}</h3>
 					<p>{$t('enq.addr1', company.address.full)}</p>
 					<p style="margin-top:6px;"><a href={company.phoneHref}>{company.phone}</a></p>

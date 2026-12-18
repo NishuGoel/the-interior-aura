@@ -9,18 +9,14 @@ export const company = {
 		'Interior surfaces, considered — flooring, walls, ceilings and soft layers, sourced and crafted by hand in India.',
 	established: 2022,
 	address: {
-		line1: '820/28, Jyoti Park, Gali No. 13',
-		line2: 'Sector 7 Extension, Gurugram',
-		state: 'Haryana',
-		pincode: '122006',
-		full: 'The Interior Aura, Sector 7 Extension, Gurugram, Haryana 122006, India'
+		full: 'Tek Chand Nagar, Service lane, Sec 104, Dwarka Expressway, Gurugram'
 	},
 	gst: '06CENPG0052F2ZV',
 	serviceAreas: ['Gurgaon', 'Faridabad', 'Manesar', 'Sohna', 'Delhi NCR'],
 	contactPerson: 'Saksham Goel',
-	phone: '+91 80477 92861',
-	phoneHref: 'tel:+918047792861',
-	email: 'hello@theinterioraura.com',
+	phone: '+91 9711138899',
+	phoneHref: 'tel:+919711138899',
+	email: 'theinterioraura@gmail.com',
 	hours: 'Mon – Sat: 10:00 AM – 7:00 PM'
 };
 

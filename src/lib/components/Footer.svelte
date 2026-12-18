@@ -25,7 +25,7 @@
 				</div>
 				<div class="foot-col">
 					<h4>{$t('foot.col2h', 'House')}</h4>
-					<a href="{base}/atelier">{$t('nav.atelier', 'The Atelier')}</a>
+					<a href="{base}/atelier">{$t('nav.atelier', 'The Studio')}</a>
 					<a href="{base}/#heritage">{$t('ft.eyebrow', 'The Heritage Edit')}</a>
 					<a href="{base}/enquire">{$t('nav.enquire', 'Enquire')}</a>
 					<a href="{base}/enquire">{$t('foot.trade', 'Trade & projects')}</a>
