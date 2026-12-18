@@ -806,12 +806,12 @@ form.enquiry {
 	margin-bottom: 52px;
 }
 .foot-brand .mark {
-	font-size: 28px;
+	font-size: 36px;
 }
 .foot-brand p {
 	color: var(--clay-dim);
-	font-size: 13px;
-	max-width: 32ch;
+	font-size: 15px;
+	max-width: 36ch;
 	margin: 16px 0 0;
 }
 .foot-cols {
