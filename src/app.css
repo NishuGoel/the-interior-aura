@@ -1042,32 +1042,43 @@ form.enquiry {
 }
 .directory a {
 	flex: none;
-	min-width: 240px;
-	padding: 30px 32px 34px;
-	border-left: 1px solid var(--line-soft);
-	transition: background 0.4s var(--ease);
+	min-width: 260px;
+	padding: 64px 32px 30px;
+	border-left: 1px solid rgba(241, 234, 220, 0.14);
+	/* photo tile: always dark with light text, in both themes */
+	position: relative;
+	isolation: isolate;
+	background: #241d17 center / cover no-repeat;
 }
-.directory a:hover {
-	background: rgba(169, 138, 82, 0.07);
+.directory a::before {
+	content: '';
+	position: absolute;
+	inset: 0;
+	z-index: -1;
+	background: linear-gradient(rgba(20, 16, 12, 0.35), rgba(20, 16, 12, 0.82));
+	transition: opacity 0.4s var(--ease);
+}
+.directory a:hover::before {
+	opacity: 0.7;
 }
 .directory .no {
 	font-family: var(--serif);
 	font-style: italic;
 	font-size: 14px;
-	color: var(--bronze-d);
+	color: #c9a96a;
 }
 .directory .nm {
 	font-family: var(--serif);
 	font-size: 20px;
 	margin-top: 8px;
-	color: var(--fg);
+	color: #f4eee2;
 	line-height: 1.15;
 }
 .directory .tm {
 	font-size: 11px;
 	letter-spacing: 0.14em;
 	text-transform: uppercase;
-	color: var(--fg-dim);
+	color: rgba(244, 238, 226, 0.78);
 	margin-top: 8px;
 }
 

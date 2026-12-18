@@ -23,14 +23,15 @@ export const company = {
 
 // The nine categories shown site-wide (homepage strip, footer, enquiry form).
 // Every category has its own collection page.
-export const categories = [
-	{ name: 'Floorings', term: 'Underfoot', href: '/collections/flooring' },
-	{ name: 'Wallpapers', term: 'Pattern & colour', href: '/collections/walls' },
-	{ name: 'Wall Panels', term: 'Texture & depth', href: '/collections/walls' },
+// `image` is the photo behind the category's tile in the moving strip; tiles without one stay plain.
+export const categories: { name: string; term: string; href: string; image?: string }[] = [
+	{ name: 'Floorings', term: 'Underfoot', href: '/collections/flooring', image: '/images/plate-flooring.jpg' },
+	{ name: 'Wallpapers', term: 'Pattern & colour', href: '/collections/walls', image: '/images/wallpaper-designer.jpg' },
+	{ name: 'Wall Panels', term: 'Texture & depth', href: '/collections/walls', image: '/images/panelling.jpg' },
 	{ name: 'Window Blinds', term: 'Light, controlled', href: '/collections/blinds' },
-	{ name: 'Carpet Floorings', term: 'The soft layer', href: '/collections/carpets' },
-	{ name: 'Deckings', term: 'Outdoors', href: '/collections/deckings' },
-	{ name: 'False Ceilings', term: 'The fifth wall', href: '/collections/ceilings' },
+	{ name: 'Carpet Floorings', term: 'The soft layer', href: '/collections/carpets', image: '/images/carpet-fitted.jpg' },
+	{ name: 'Deckings', term: 'Outdoors', href: '/collections/deckings', image: '/images/deck.jpg' },
+	{ name: 'False Ceilings', term: 'The fifth wall', href: '/collections/ceilings', image: '/images/ceiling-false.jpg' },
 	{ name: 'Glass Films', term: 'Privacy & glow', href: '/collections/glass-films' },
 	{ name: 'Wall Paints & Textures', term: 'Colour & finish', href: '/collections/paints' }
 ];
