@@ -16,7 +16,7 @@ const dict: Record<Lang, Record<string, string>> = {
 		'hero.h1.pre': 'Jeder Raum hat',
 		'hero.h1.em': 'eine Aura.',
 		'hero.lede':
-			'Wir bringen Ihnen die Oberflächen, die sie tragen — Boden, Wände, Decken und die weiche Schicht. Sorgfältig bei ausgewählten Herstellern beschafft und verlegt nach dem Maßstab der durchdachtesten Interieurs der Welt.',
+			'Wir bringen Ihnen die Oberflächen, die sie tragen — Boden, Wände, Decken und die weiche Schicht. Sorgfältig bei ausgewählten Herstellern beschafft und mit Blick für jede Kante verlegt.',
 		'hero.cta1': 'Kollektionen ansehen',
 		'hero.cta2': 'Beratung vereinbaren',
 		'hero.cap': 'Ein Raum, ganz komponiert — vom Boden bis zur Decke.',

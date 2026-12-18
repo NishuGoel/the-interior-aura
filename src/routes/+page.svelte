@@ -28,7 +28,7 @@
 				<p class="lede">
 					{$t(
 						'hero.lede',
-						"We bring you the surfaces that hold it — flooring, walls, ceilings and the soft layer — carefully sourced from trusted makers and fitted to the standard of the world's most considered interiors."
+						"We bring you the surfaces that hold it — flooring, walls, ceilings and the soft layer — carefully sourced from trusted makers and fitted with attention to every edge."
 					)}
 				</p>
 				<div class="hero-actions">

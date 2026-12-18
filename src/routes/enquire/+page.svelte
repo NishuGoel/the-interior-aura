@@ -43,6 +43,7 @@
 			// Static site: FormSubmit forwards the enquiry to the studio inbox.
 			const res = await fetch(`https://formsubmit.co/ajax/${company.email}`, {
 				method: 'POST',
+				signal: AbortSignal.timeout(15000), // don't leave the visitor waiting if the service is slow
 				headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
 				body: JSON.stringify({
 					_subject: `Enquiry: ${interest} — ${name}`,
