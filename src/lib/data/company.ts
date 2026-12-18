@@ -17,7 +17,7 @@ export const company = {
 	phone: '+91 9711138899',
 	phoneHref: 'tel:+919711138899',
 	email: 'theinterioraura@gmail.com',
-	hours: 'Mon – Sat: 10:00 AM – 7:00 PM'
+	hours: 'Tue – Sun: 11:00 AM – 7:30 PM'
 };
 
 export interface Product {
