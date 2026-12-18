@@ -5,7 +5,8 @@
 	let name = $state('');
 	let phone = $state('');
 	let email = $state('');
-	let region = $state('India');
+	let city = $state('');
+	let quantity = $state('');
 	const interests = [
 		'Floorings',
 		'Wallpapers',
@@ -26,15 +27,19 @@
 	let honey = $state(''); // hidden field: bots fill it, people don't
 
 	const details = () =>
-		`Enquiry: ${interest}\nName: ${name}\nPhone: ${phone}\nEmail: ${email}\nLocation: ${region}\n\n${message}`;
+		`Enquiry: ${interest}\nName: ${name}\nPhone: ${phone}\nEmail: ${email}\nCity: ${city}\nQuantity: ${quantity}\n\n${message}`;
 	const waHref = $derived(
 		`https://wa.me/${company.phone.replace(/\D/g, '')}?text=${encodeURIComponent(details())}`
 	);
 
 	async function handleSubmit(event: SubmitEvent) {
 		event.preventDefault();
-		if (!name.trim() || !(phone.trim() || email.trim())) {
-			sent = $t('msg.validate', 'Please add your name and a phone number or email so we can reply.');
+		if (!name.trim() || !phone.trim() || !email.trim() || !city.trim()) {
+			sent = $t('msg.validate', 'Please fill in your name, phone, email and city so we can reply.');
+			return;
+		}
+		if (phone.replace(/\D/g, '').length < 10 || !/^\S+@\S+\.\S+$/.test(email.trim())) {
+			sent = $t('msg.invalid', 'Please check your phone number and email address.');
 			return;
 		}
 		sending = true;
@@ -54,7 +59,8 @@
 					Name: name,
 					Phone: phone,
 					email, // lowercase: Web3Forms uses it as the reply-to address
-					Location: region,
+					City: city,
+					Quantity: quantity,
 					'Interested in': interest,
 					Message: message
 				})
@@ -132,31 +138,33 @@
 							<input id="name" name="name" type="text" bind:value={name} required />
 						</div>
 						<div class="field">
-							<label for="phone">{$t('form.phone', 'Phone (optional)')}</label>
-							<input id="phone" name="phone" type="tel" bind:value={phone} />
+							<label for="phone">{$t('form.phone', 'Phone')}</label>
+							<input id="phone" name="phone" type="tel" autocomplete="tel" bind:value={phone} required />
 						</div>
 					</div>
 					<div class="two">
 						<div class="field">
-							<label for="email">{$t('form.email', 'Email (optional)')}</label>
-							<input id="email" name="email" type="email" bind:value={email} />
+							<label for="email">{$t('form.email', 'Email')}</label>
+							<input id="email" name="email" type="email" autocomplete="email" bind:value={email} required />
 						</div>
 						<div class="field">
-							<label for="region">{$t('form.location', 'Location')}</label>
-							<select id="region" name="region" bind:value={region}>
-								<option value="India">{$t('form.loc1', 'India')}</option>
-								<option value="Europe">{$t('form.loc2', 'Europe')}</option>
-								<option value="Elsewhere">{$t('form.loc3', 'Elsewhere')}</option>
-							</select>
+							<label for="city">{$t('form.city', 'City')}</label>
+							<input id="city" name="city" type="text" autocomplete="address-level2" bind:value={city} required />
 						</div>
 					</div>
-					<div class="field">
-						<label for="interest">{$t('form.interest', 'Interested in')}</label>
-						<select id="interest" name="interest" bind:value={interest}>
-							{#each interests as i}
-								<option value={i}>{$t(`int.${i}`, i)}</option>
-							{/each}
-						</select>
+					<div class="two">
+						<div class="field">
+							<label for="interest">{$t('form.interest', 'Interested in')}</label>
+							<select id="interest" name="interest" bind:value={interest}>
+								{#each interests as i}
+									<option value={i}>{$t(`int.${i}`, i)}</option>
+								{/each}
+							</select>
+						</div>
+						<div class="field">
+							<label for="quantity">{$t('form.quantity', 'Quantity needed')}</label>
+							<input id="quantity" name="quantity" type="text" bind:value={quantity} placeholder={$t('form.qtyph', 'e.g. 450 sq ft, 3 rooms, 6 windows')} />
+						</div>
 					</div>
 					<div class="field">
 						<label for="msg">{$t('form.about', 'About the room')}</label>

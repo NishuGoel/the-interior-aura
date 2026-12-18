@@ -89,12 +89,8 @@ const dict: Record<Lang, Record<string, string>> = {
 		'enq.studio': 'Das Studio',
 		'enq.studiodesc': 'Für Handel, größere Projekte und Lieferung über Indien hinaus.',
 		'form.name': 'Name',
-		'form.phone': 'Telefon (optional)',
-		'form.email': 'E-Mail (optional)',
-		'form.location': 'Standort',
-		'form.loc1': 'Indien',
-		'form.loc2': 'Europa',
-		'form.loc3': 'Anderswo',
+		'form.phone': 'Telefon',
+		'form.email': 'E-Mail',
 		'form.interest': 'Interesse an',
 		'int.Floorings': 'Bodenbeläge',
 		'int.Wallpapers': 'Tapeten',
@@ -151,7 +147,7 @@ const dict: Record<Lang, Record<string, string>> = {
 		'enq.doorstep':
 			'Musterbesuche in Gurgaon, Faridabad, Manesar, Sohna und Delhi NCR — ohne Verpflichtung.',
 		'msg.thanks': 'Vielen Dank, {name}. Wir melden uns innerhalb von 24 Stunden.',
-		'msg.validate': 'Bitte geben Sie Ihren Namen und eine Telefonnummer oder E-Mail an, damit wir antworten können.',
+		'msg.validate': 'Bitte geben Sie Namen, Telefon, E-Mail und Stadt an, damit wir antworten können.',
 		'msg.error': 'Das Senden hat leider nicht geklappt. Bitte versuchen Sie es erneut oder nutzen Sie WhatsApp oder rufen Sie uns an.',
 		'form.sending': 'Wird gesendet …',
 		'form.wa': 'Oder per WhatsApp senden',
@@ -209,7 +205,7 @@ const dict: Record<Lang, Record<string, string>> = {
 
 const MSG_EN: Record<string, string> = {
 	'msg.thanks': 'Thank you, {name}. We’ll be in touch within 24 hours.',
-	'msg.validate': 'Please add your name and a phone number or email so we can reply.'
+	'msg.validate': 'Please fill in your name, phone, email and city so we can reply.'
 };
 
 export const lang = writable<Lang>('en');
