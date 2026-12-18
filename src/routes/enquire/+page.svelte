@@ -1,12 +1,24 @@
 <script lang="ts">
-	import { company, collections } from '$lib/data/company';
+	import { company } from '$lib/data/company';
 	import { t, lang } from '$lib/i18n';
 
 	let name = $state('');
 	let phone = $state('');
 	let email = $state('');
 	let region = $state('India');
-	let interest = $state(collections[0].title);
+	const interests = [
+		'Floorings',
+		'Wallpapers',
+		'Wall Panels',
+		'Window Blinds',
+		'Carpet Floorings',
+		'Deckings',
+		'False Ceilings',
+		'Glass Films',
+		'Wall Paints & Textures',
+		'Other'
+	];
+	let interest = $state(interests[0]);
 	let message = $state('');
 	let sent = $state('');
 
@@ -107,8 +119,8 @@
 					<div class="field">
 						<label for="interest">{$t('form.interest', 'Interested in')}</label>
 						<select id="interest" name="interest" bind:value={interest}>
-							{#each collections as c}
-								<option value={c.title}>{$t(`col.${c.slug}.title`, c.title)}</option>
+							{#each interests as i}
+								<option value={i}>{$t(`int.${i}`, i)}</option>
 							{/each}
 						</select>
 					</div>
