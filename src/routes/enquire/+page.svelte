@@ -22,21 +22,53 @@
 	let message = $state('');
 	let sent = $state('');
 
-	function handleSubmit(event: SubmitEvent) {
+	let sending = $state(false);
+	let honey = $state(''); // hidden field: bots fill it, people don't
+
+	const details = () =>
+		`Enquiry: ${interest}\nName: ${name}\nPhone: ${phone}\nEmail: ${email}\nLocation: ${region}\n\n${message}`;
+	const waHref = $derived(
+		`https://wa.me/${company.phone.replace(/\D/g, '')}?text=${encodeURIComponent(details())}`
+	);
+
+	async function handleSubmit(event: SubmitEvent) {
 		event.preventDefault();
-		if (!name.trim()) {
-			sent = $t('msg.validate', 'Please add your name so we can reply.');
+		if (!name.trim() || !(phone.trim() || email.trim())) {
+			sent = $t('msg.validate', 'Please add your name and a phone number or email so we can reply.');
 			return;
 		}
-		// Static site: hand the enquiry to WhatsApp, pre-filled, for the visitor to send.
-		const text = encodeURIComponent(
-			`Enquiry: ${interest}\nName: ${name}\nPhone: ${phone}\nEmail: ${email}\nLocation: ${region}\n\n${message}`
-		);
-		window.open(`https://wa.me/${company.phone.replace(/\D/g, '')}?text=${text}`, '_blank');
-		sent = $t('msg.thanks', 'Thank you, {name}. We’ll be in touch within 24 hours.').replace(
-			'{name}',
-			name.split(' ')[0]
-		);
+		sending = true;
+		sent = '';
+		try {
+			// Static site: FormSubmit forwards the enquiry to the studio inbox.
+			const res = await fetch(`https://formsubmit.co/ajax/${company.email}`, {
+				method: 'POST',
+				headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+				body: JSON.stringify({
+					_subject: `Enquiry: ${interest} — ${name}`,
+					_template: 'table',
+					_honey: honey,
+					Name: name,
+					Phone: phone,
+					Email: email,
+					Location: region,
+					'Interested in': interest,
+					Message: message
+				})
+			});
+			if (!res.ok) throw new Error(String(res.status));
+			sent = $t('msg.thanks', 'Thank you, {name}. We’ll be in touch within 24 hours.').replace(
+				'{name}',
+				name.split(' ')[0]
+			);
+		} catch {
+			sent = $t(
+				'msg.error',
+				'Sorry, that did not send. Please try again, or use WhatsApp or call us.'
+			);
+		} finally {
+			sending = false;
+		}
 	}
 </script>
 
@@ -133,9 +165,15 @@
 							placeholder={$t('form.ph', "Room, rough size, the feeling you're after, any deadline…")}
 						></textarea>
 					</div>
-					<button type="submit" class="btn btn-ink" style="justify-self:start;">
-						{$t('form.send', 'Send enquiry')}
-					</button>
+					<input type="text" name="_honey" bind:value={honey} tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none;" />
+					<div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;">
+						<button type="submit" class="btn btn-ink" disabled={sending}>
+							{sending ? $t('form.sending', 'Sending…') : $t('form.send', 'Send enquiry')}
+						</button>
+						<a class="btn" style="border-color:#1e1813;color:#1e1813;" href={waHref} target="_blank" rel="noopener">
+							{$t('form.wa', 'Or send on WhatsApp')}
+						</a>
+					</div>
 					<p class="sent" role="status" aria-live="polite">{sent}</p>
 					<p class="form-note">{$t('form.note', 'We reply within 24 hours.')}</p>
 				</form>
