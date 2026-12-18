@@ -40,24 +40,26 @@
 		sending = true;
 		sent = '';
 		try {
-			// Static site: FormSubmit forwards the enquiry to the studio inbox.
-			const res = await fetch(`https://formsubmit.co/ajax/${company.email}`, {
+			// Static site: Web3Forms forwards the enquiry to the studio inbox.
+			// The access key is public by design (it only allows sending to that inbox).
+			const res = await fetch('https://api.web3forms.com/submit', {
 				method: 'POST',
 				signal: AbortSignal.timeout(15000), // don't leave the visitor waiting if the service is slow
 				headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
 				body: JSON.stringify({
-					_subject: `Enquiry: ${interest} — ${name}`,
-					_template: 'table',
-					_honey: honey,
+					access_key: '9f8d2ea0-2bf3-4578-aa60-c7bd797a2d23',
+					subject: `Enquiry: ${interest} — ${name}`,
+					from_name: 'The Interior Aura website',
+					botcheck: honey,
 					Name: name,
 					Phone: phone,
-					Email: email,
+					email, // lowercase: Web3Forms uses it as the reply-to address
 					Location: region,
 					'Interested in': interest,
 					Message: message
 				})
 			});
-			if (!res.ok) throw new Error(String(res.status));
+			if (!res.ok || !(await res.json()).success) throw new Error(String(res.status));
 			sent = $t('msg.thanks', 'Thank you, {name}. We’ll be in touch within 24 hours.').replace(
 				'{name}',
 				name.split(' ')[0]
@@ -166,7 +168,7 @@
 							placeholder={$t('form.ph', "Room, rough size, the feeling you're after, any deadline…")}
 						></textarea>
 					</div>
-					<input type="text" name="_honey" bind:value={honey} tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none;" />
+					<input type="text" name="botcheck" bind:value={honey} tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none;" />
 					<div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;">
 						<button type="submit" class="btn btn-ink" disabled={sending}>
 							{sending ? $t('form.sending', 'Sending…') : $t('form.send', 'Send enquiry')}
