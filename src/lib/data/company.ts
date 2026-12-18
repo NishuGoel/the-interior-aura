@@ -1,4 +1,5 @@
-// Pricing note: the ₹40/sq ft nylon carpet rate is confirmed from the company's
+// Pricing note: flooring rates (Dec 2026) and the ₹40/sq ft nylon carpet rate are confirmed by the business;
+// the carpet rate also appears on the company's
 // public IndiaMART listing. All other prices are indicative Gurgaon-market
 // starting rates ("from ₹X") — adjust here as the business confirms its list.
 
@@ -43,6 +44,8 @@ export interface Collection {
 	kinds: string;
 	scene: 'scene-warm' | 'scene-clay' | 'scene-green' | 'scene-stone' | 'scene-soft';
 	darkPlate: boolean;
+	/** Optional extra line shown under the price list. */
+	note?: string;
 	products: Product[];
 }
 
@@ -58,47 +61,72 @@ export const collections: Collection[] = [
 		description:
 			'The plane you live on, and the one a room is judged by first. Warm, quiet, and built to last a generation.',
 		kinds:
-			'Engineered & laminate wood · SPC stone-composite · luxury vinyl tile & plank · waterproof matte finishes',
+			'Real wood · laminate · SPC stone polymer composite · PVC adhesive flooring — in straight plank, herringbone & chevron',
+		note: 'Flooring accessories such as skirting, profiles and underlay come separately and are quoted on top of these rates.',
 		scene: 'scene-warm',
 		darkPlate: true,
 		products: [
 			{
-				name: 'Laminate wood',
-				nameDe: 'Laminatparkett',
-				description:
-					'High-density laminate in 8–12 mm — oak, walnut, maple and teak, in straight plank.',
-				descriptionDe: 'Hochdichtes Laminat in 8–12 mm — Eiche, Walnuss, Ahorn und Teak, in gerader Diele.',
+				name: 'Real wood, straight plank',
+				nameDe: 'Echtholz, gerade Diele',
+				description: 'Genuine wood flooring in straight plank — warm, natural and long-lived.',
+				descriptionDe: 'Echtholzboden in gerader Diele — warm, natürlich und langlebig.',
 				image: '/images/laminate.jpg',
-				price: 'from ₹75',
+				price: '₹600',
 				unit: 'sq ft'
 			},
 			{
-				name: 'Herringbone & chevron',
-				nameDe: 'Fischgrät & Chevron',
-				description: 'Patterned wood flooring, cut and laid for rooms that deserve ceremony.',
-				descriptionDe: 'Gemustertes Holzparkett, zugeschnitten und verlegt für Räume mit Anspruch.',
+				name: 'Real wood, herringbone & chevron',
+				nameDe: 'Echtholz, Fischgrät & Chevron',
+				description: 'Genuine wood laid in herringbone or chevron, for rooms that deserve ceremony.',
+				descriptionDe: 'Echtholz in Fischgrät oder Chevron verlegt — für Räume mit Anspruch.',
 				image: '/images/herringbone.jpg',
-				price: 'from ₹120',
+				price: '₹750',
 				unit: 'sq ft'
 			},
 			{
-				name: 'SPC stone-composite',
-				nameDe: 'SPC-Steinverbund',
-				description:
-					'Fully waterproof stone-polymer planks with a click-lock fit. Warm underfoot, calm to live with.',
-				descriptionDe: 'Vollständig wasserfeste Stein-Polymer-Dielen mit Klicksystem. Warm unter den Füßen, ruhig im Alltag.',
+				name: 'Laminate, straight plank',
+				nameDe: 'Laminat, gerade Diele',
+				description: 'Laminated wood-look flooring in straight plank — the practical everyday choice.',
+				descriptionDe: 'Laminat in Holzoptik, gerade Diele — die praktische Wahl für jeden Tag.',
+				image: '/images/laminate.jpg',
+				price: '₹120',
+				unit: 'sq ft'
+			},
+			{
+				name: 'Laminate, herringbone & chevron',
+				nameDe: 'Laminat, Fischgrät & Chevron',
+				description: 'Laminated flooring in herringbone or chevron — pattern without the cost of real wood.',
+				descriptionDe: 'Laminat in Fischgrät oder Chevron — Muster ohne den Preis von Echtholz.',
+				image: '/images/herringbone.jpg',
+				price: '₹180',
+				unit: 'sq ft'
+			},
+			{
+				name: 'SPC, straight plank',
+				nameDe: 'SPC, gerade Diele',
+				description: 'Stone polymer composite flooring — fully waterproof, with a click-lock fit.',
+				descriptionDe: 'Stein-Polymer-Verbundboden — vollständig wasserfest, mit Klicksystem.',
 				image: '/images/spc.jpg',
-				price: 'from ₹90',
+				price: '₹160',
 				unit: 'sq ft'
 			},
 			{
-				name: 'Luxury vinyl tile & plank',
-				nameDe: 'Luxus-Vinyl in Fliese & Diele',
-				description:
-					'Quiet, resilient vinyl in wood and stone readings — for hardworking rooms.',
-				descriptionDe: 'Leises, strapazierfähiges Vinyl in Holz- und Steinoptik — für stark genutzte Räume.',
+				name: 'SPC, herringbone',
+				nameDe: 'SPC, Fischgrät',
+				description: 'Stone polymer composite flooring laid in a herringbone pattern — waterproof, with character.',
+				descriptionDe: 'Stein-Polymer-Verbundboden im Fischgrätmuster — wasserfest, mit Charakter.',
+				image: '/images/spc.jpg',
+				price: '₹200',
+				unit: 'sq ft'
+			},
+			{
+				name: 'PVC adhesive flooring',
+				nameDe: 'PVC-Klebeboden',
+				description: 'Glue-down PVC flooring in wood and stone looks — quiet, resilient and easy on the budget.',
+				descriptionDe: 'Verklebter PVC-Boden in Holz- und Steinoptik — leise, strapazierfähig und günstig.',
 				image: '/images/lvt.jpg',
-				price: 'from ₹35',
+				price: '₹40',
 				unit: 'sq ft'
 			},
 			{

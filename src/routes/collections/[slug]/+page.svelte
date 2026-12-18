@@ -70,6 +70,10 @@
 			)}
 		</p>
 
+		{#if c.note}
+			<p class="price-note" style="margin-top:10px;">{c.note}</p>
+		{/if}
+
 		<div style="margin-top:70px;">
 			<a href="{base}/enquire" class="btn btn-ink">{$t('nav.enquire', 'Enquire')}</a>
 		</div>

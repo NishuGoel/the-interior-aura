@@ -155,7 +155,7 @@
 						<th></th>
 						<th>{$t('cmp.lam', 'Laminate wood')}</th>
 						<th>{$t('cmp.spc', 'SPC stone-composite')}</th>
-						<th>{$t('cmp.lvt', 'Luxury vinyl')}</th>
+						<th>{$t('cmp.lvt', 'PVC adhesive flooring')}</th>
 						<th>{$t('cmp.pat', 'Herringbone & chevron')}</th>
 					</tr>
 				</thead>
@@ -183,10 +183,10 @@
 					</tr>
 					<tr>
 						<th>{$t('cmp.r4', 'From')}</th>
-						<td class="from">₹75 / sq ft</td>
-						<td class="from">₹90 / sq ft</td>
-						<td class="from">₹35 / sq ft</td>
 						<td class="from">₹120 / sq ft</td>
+						<td class="from">₹160 / sq ft</td>
+						<td class="from">₹40 / sq ft</td>
+						<td class="from">₹180 / sq ft</td>
 					</tr>
 				</tbody>
 			</table>
