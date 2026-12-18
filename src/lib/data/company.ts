@@ -128,15 +128,6 @@ export const collections: Collection[] = [
 				image: '/images/lvt.jpg',
 				price: '₹40',
 				unit: 'sq ft'
-			},
-			{
-				name: 'Deck flooring',
-				nameDe: 'Terrassendielen',
-				description: 'Weathered-in composite decking for balconies, terraces and open air.',
-				descriptionDe: 'Witterungsbeständige Kompositdielen für Balkon, Terrasse und den Außenbereich.',
-				image: '/images/deck.jpg',
-				price: 'from ₹180',
-				unit: 'sq ft'
 			}
 		]
 	},

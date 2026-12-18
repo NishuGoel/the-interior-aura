@@ -9,7 +9,7 @@
 		{ name: 'Wall Panels', term: 'Texture & depth', href: '/collections/walls' },
 		{ name: 'Window Blinds', term: 'Light, controlled', href: '/enquire' },
 		{ name: 'Carpet Floorings', term: 'The soft layer', href: '/collections/carpets' },
-		{ name: 'Deckings', term: 'Outdoors', href: '/collections/flooring' },
+		{ name: 'Deckings', term: 'Outdoors', href: '/enquire' },
 		{ name: 'False Ceilings', term: 'The fifth wall', href: '/collections/ceilings' },
 		{ name: 'Glass Films', term: 'Privacy & glow', href: '/enquire' },
 		{ name: 'Wall Paints & Textures', term: 'Colour & finish', href: '/enquire' }
