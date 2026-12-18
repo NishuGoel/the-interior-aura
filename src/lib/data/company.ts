@@ -67,7 +67,7 @@ export const collections: Collection[] = [
 		darkPlate: true,
 		products: [
 			{
-				name: 'Real wood, straight plank',
+				name: 'Real Wood, Straight Plank',
 				nameDe: 'Echtholz, gerade Diele',
 				description: 'Genuine wood flooring in straight plank — warm, natural and long-lived.',
 				descriptionDe: 'Echtholzboden in gerader Diele — warm, natürlich und langlebig.',
@@ -76,7 +76,7 @@ export const collections: Collection[] = [
 				unit: 'sq ft'
 			},
 			{
-				name: 'Real wood, herringbone & chevron',
+				name: 'Real Wood, Herringbone & Chevron',
 				nameDe: 'Echtholz, Fischgrät & Chevron',
 				description: 'Genuine wood laid in herringbone or chevron, for rooms that deserve ceremony.',
 				descriptionDe: 'Echtholz in Fischgrät oder Chevron verlegt — für Räume mit Anspruch.',
@@ -85,7 +85,7 @@ export const collections: Collection[] = [
 				unit: 'sq ft'
 			},
 			{
-				name: 'Laminate, straight plank',
+				name: 'Laminate, Straight Plank',
 				nameDe: 'Laminat, gerade Diele',
 				description: 'Laminated wood-look flooring in straight plank — the practical everyday choice.',
 				descriptionDe: 'Laminat in Holzoptik, gerade Diele — die praktische Wahl für jeden Tag.',
@@ -94,7 +94,7 @@ export const collections: Collection[] = [
 				unit: 'sq ft'
 			},
 			{
-				name: 'Laminate, herringbone & chevron',
+				name: 'Laminate, Herringbone & Chevron',
 				nameDe: 'Laminat, Fischgrät & Chevron',
 				description: 'Laminated flooring in herringbone or chevron — pattern without the cost of real wood.',
 				descriptionDe: 'Laminat in Fischgrät oder Chevron — Muster ohne den Preis von Echtholz.',
@@ -103,7 +103,7 @@ export const collections: Collection[] = [
 				unit: 'sq ft'
 			},
 			{
-				name: 'SPC, straight plank',
+				name: 'SPC, Straight Plank',
 				nameDe: 'SPC, gerade Diele',
 				description: 'Stone polymer composite flooring — fully waterproof, with a click-lock fit.',
 				descriptionDe: 'Stein-Polymer-Verbundboden — vollständig wasserfest, mit Klicksystem.',
@@ -112,7 +112,7 @@ export const collections: Collection[] = [
 				unit: 'sq ft'
 			},
 			{
-				name: 'SPC, herringbone',
+				name: 'SPC, Herringbone',
 				nameDe: 'SPC, Fischgrät',
 				description: 'Stone polymer composite flooring laid in a herringbone pattern — waterproof, with character.',
 				descriptionDe: 'Stein-Polymer-Verbundboden im Fischgrätmuster — wasserfest, mit Charakter.',
@@ -121,7 +121,7 @@ export const collections: Collection[] = [
 				unit: 'sq ft'
 			},
 			{
-				name: 'PVC adhesive flooring',
+				name: 'PVC Adhesive Flooring',
 				nameDe: 'PVC-Klebeboden',
 				description: 'Glue-down PVC flooring in wood and stone looks — quiet, resilient and easy on the budget.',
 				descriptionDe: 'Verklebter PVC-Boden in Holz- und Steinoptik — leise, strapazierfähig und günstig.',
@@ -147,7 +147,7 @@ export const collections: Collection[] = [
 		darkPlate: false,
 		products: [
 			{
-				name: 'Designer wallpaper',
+				name: 'Designer Wallpaper',
 				nameDe: 'Designertapeten',
 				description:
 					'Brand and imported papers — botanical, geometric, jewel-toned. Washable, long-lived.',
@@ -157,7 +157,7 @@ export const collections: Collection[] = [
 				unit: 'roll'
 			},
 			{
-				name: 'Custom-printed murals',
+				name: 'Custom-Printed Murals',
 				nameDe: 'Individuell bedruckte Wandbilder',
 				description: 'Your artwork, photograph or pattern, printed to the exact wall.',
 				descriptionDe: 'Ihr Motiv, Foto oder Muster, passgenau auf die Wand gedruckt.',
@@ -166,7 +166,7 @@ export const collections: Collection[] = [
 				unit: 'sq ft'
 			},
 			{
-				name: 'PVC & WPC panelling',
+				name: 'PVC & WPC Panelling',
 				nameDe: 'PVC- & WPC-Paneele',
 				description:
 					'Fluted, louvered and wood-grain panels — moisture-proof and made to meet cleanly.',
@@ -176,7 +176,7 @@ export const collections: Collection[] = [
 				unit: 'sq ft'
 			},
 			{
-				name: 'HD & vinyl-backed paper',
+				name: 'HD & Vinyl-Backed Paper',
 				nameDe: 'HD- & vinylkaschierte Tapeten',
 				description: 'Heavy-duty textured papers for commercial walls and high-touch rooms.',
 				descriptionDe: 'Robuste Strukturtapeten für gewerbliche Wände und stark beanspruchte Räume.',
@@ -201,7 +201,7 @@ export const collections: Collection[] = [
 		darkPlate: true,
 		products: [
 			{
-				name: 'Decorative false ceilings',
+				name: 'Decorative False Ceilings',
 				nameDe: 'Dekorative abgehängte Decken',
 				description: 'Coves, trays and shadow lines — the quiet architecture overhead.',
 				descriptionDe: 'Voutenlicht, Deckenspiegel und Schattenfugen — die leise Architektur über Ihnen.',
@@ -210,7 +210,7 @@ export const collections: Collection[] = [
 				unit: 'sq ft'
 			},
 			{
-				name: 'Feature & cove work',
+				name: 'Feature & Cove Work',
 				nameDe: 'Licht- & Voutendecken',
 				description:
 					'Timber-lined coves and sculpted features, drawn to the room and lit from within.',
@@ -237,7 +237,7 @@ export const collections: Collection[] = [
 		darkPlate: true,
 		products: [
 			{
-				name: 'Nylon carpet, fitted',
+				name: 'Nylon Carpet, Fitted',
 				nameDe: 'Nylonteppich, verlegt',
 				description: 'The house staple — soft, even, everyday. Material and fitting included.',
 				descriptionDe: 'Der Klassiker des Hauses — weich, gleichmäßig, alltagstauglich. Material und Verlegung inklusive.',
@@ -246,7 +246,7 @@ export const collections: Collection[] = [
 				unit: 'sq ft'
 			},
 			{
-				name: 'Modular carpet tiles',
+				name: 'Modular Carpet Tiles',
 				nameDe: 'Modulare Teppichfliesen',
 				description: 'Tiles for offices and studios — replace one, not the room.',
 				descriptionDe: 'Fliesen für Büros und Studios — eine austauschen statt den ganzen Raum.',

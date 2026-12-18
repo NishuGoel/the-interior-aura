@@ -153,10 +153,10 @@
 				<thead>
 					<tr>
 						<th></th>
-						<th>{$t('cmp.lam', 'Laminate wood')}</th>
-						<th>{$t('cmp.spc', 'SPC stone-composite')}</th>
-						<th>{$t('cmp.lvt', 'PVC adhesive flooring')}</th>
-						<th>{$t('cmp.pat', 'Herringbone & chevron')}</th>
+						<th>{$t('cmp.lam', 'Laminate Wood')}</th>
+						<th>{$t('cmp.spc', 'SPC Stone-Composite')}</th>
+						<th>{$t('cmp.lvt', 'PVC Adhesive Flooring')}</th>
+						<th>{$t('cmp.pat', 'Herringbone & Chevron')}</th>
 					</tr>
 				</thead>
 				<tbody>
