@@ -139,7 +139,7 @@ const dict: Record<Lang, Record<string, string>> = {
 		'fact.serving': 'Einzugsgebiet',
 		'enq.hours': 'Öffnungszeiten',
 		'enq.doorstep':
-			'Kostenlose Musterbesuche in Gurgaon, Faridabad, Manesar, Sohna und Delhi NCR — ohne Verpflichtung.',
+			'Musterbesuche in Gurgaon, Faridabad, Manesar, Sohna und Delhi NCR — ohne Verpflichtung.',
 		'msg.thanks': 'Vielen Dank, {name}. Wir melden uns innerhalb von zwei Werktagen.',
 		'msg.validate': 'Bitte geben Sie Namen und E-Mail an, damit wir antworten können.',
 		'quick.wa': 'Per WhatsApp schreiben',
