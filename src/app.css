@@ -87,6 +87,10 @@ h3 {
 .eyebrow.dim {
 	color: var(--bronze-d);
 }
+/* home hero label ("Interior surfaces · Studio since 2022") */
+.hero .eyebrow {
+	font-size: 15px;
+}
 
 /* header */
 .site-header {
