@@ -42,7 +42,7 @@
 				</div>
 				<div class="entry-body">
 					<span class="layer-no">{$t(`col.${c.slug}.layer`, c.layerNo)}</span>
-					<h3>{$t(`col.${c.slug}.title`, c.title)}</h3>
+					<h3><a href="{base}/collections/{c.slug}">{$t(`col.${c.slug}.title`, c.title)}</a></h3>
 					<div class="term">{$t(`col.${c.slug}.term`, c.term)}</div>
 					<p class="desc">{$t(`col.${c.slug}.desc`, c.description)}</p>
 					<div class="kinds">{$t(`col.${c.slug}.kinds`, c.kinds)}</div>

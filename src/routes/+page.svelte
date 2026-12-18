@@ -108,16 +108,16 @@
 
 		{#each collections as c, i}
 			<article class="entry {i % 2 === 1 ? 'flip' : ''}" use:reveal>
-				<div class="entry-media">
+				<a class="entry-media" href="{base}/collections/{c.slug}" tabindex="-1" aria-hidden="true" style="display:block;">
 					<div class="plate">
 						<img class="scene" src="{base}{c.image}" alt={c.title} loading="lazy" />
 						<div class="shade" aria-hidden="true"></div>
 						<span class="plno">{$t(`col.${c.slug}.pl`, c.plate)}</span>
 					</div>
-				</div>
+				</a>
 				<div class="entry-body">
 					<span class="layer-no">{$t(`col.${c.slug}.layer`, c.layerNo)}</span>
-					<h3>{$t(`col.${c.slug}.title`, c.title)}</h3>
+					<h3><a href="{base}/collections/{c.slug}">{$t(`col.${c.slug}.title`, c.title)}</a></h3>
 					<div class="term">{$t(`col.${c.slug}.term`, c.term)}</div>
 					<p class="desc">{$t(`col.${c.slug}.desc`, c.description)}</p>
 					<div class="kinds">{$t(`col.${c.slug}.kinds`, c.kinds)}</div>
