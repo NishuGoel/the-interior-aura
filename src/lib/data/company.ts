@@ -134,7 +134,7 @@ export const collections: Collection[] = [
 	{
 		slug: 'walls',
 		title: 'Walls',
-		shortTitle: 'Walls & wallpaper',
+		shortTitle: 'Walls & Wallpaper',
 		layerNo: 'Layer ii',
 		plate: 'Pl. 03 — Walls',
 		image: '/images/plate-walls.jpg',
