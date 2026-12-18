@@ -24,16 +24,15 @@
 
 	function handleSubmit(event: SubmitEvent) {
 		event.preventDefault();
-		if (!name.trim() || !email.trim()) {
-			sent = $t('msg.validate', 'Please add your name and email so we can reply.');
+		if (!name.trim()) {
+			sent = $t('msg.validate', 'Please add your name so we can reply.');
 			return;
 		}
-		// Static site: hand the enquiry to the visitor's email client.
-		const subject = encodeURIComponent(`Enquiry: ${interest || 'General'} — ${name}`);
-		const body = encodeURIComponent(
-			`Name: ${name}\nPhone: ${phone}\nEmail: ${email}\nLocation: ${region}\nInterested in: ${interest}\n\n${message}`
+		// Static site: hand the enquiry to WhatsApp, pre-filled, for the visitor to send.
+		const text = encodeURIComponent(
+			`Enquiry: ${interest}\nName: ${name}\nPhone: ${phone}\nEmail: ${email}\nLocation: ${region}\n\n${message}`
 		);
-		window.location.href = `mailto:${company.email}?subject=${subject}&body=${body}`;
+		window.open(`https://wa.me/${company.phone.replace(/\D/g, '')}?text=${text}`, '_blank');
 		sent = $t('msg.thanks', 'Thank you, {name}. We’ll be in touch within 24 hours.').replace(
 			'{name}',
 			name.split(' ')[0]
@@ -75,7 +74,7 @@
 				</div>
 				<div class="contact-card">
 					<span class="role">{$t('enq.role2', 'Projects & international enquiries')}</span>
-					<h3>{$t('enq.studio', 'The studio')}</h3>
+					<h3>{$t('enq.studio', 'The Studio')}</h3>
 					<p>{$t('enq.studiodesc', 'For trade, larger projects and delivery beyond India.')}</p>
 					<p style="margin-top:6px;"><a href="mailto:{company.email}">{company.email}</a></p>
 				</div>
@@ -104,8 +103,8 @@
 					</div>
 					<div class="two">
 						<div class="field">
-							<label for="email">{$t('form.email', 'Email')}</label>
-							<input id="email" name="email" type="email" bind:value={email} required />
+							<label for="email">{$t('form.email', 'Email (optional)')}</label>
+							<input id="email" name="email" type="email" bind:value={email} />
 						</div>
 						<div class="field">
 							<label for="region">{$t('form.location', 'Location')}</label>

@@ -90,7 +90,7 @@ const dict: Record<Lang, Record<string, string>> = {
 		'enq.studiodesc': 'Für Handel, größere Projekte und Lieferung über Indien hinaus.',
 		'form.name': 'Name',
 		'form.phone': 'Telefon (optional)',
-		'form.email': 'E-Mail',
+		'form.email': 'E-Mail (optional)',
 		'form.location': 'Standort',
 		'form.loc1': 'Indien',
 		'form.loc2': 'Europa',
@@ -151,7 +151,7 @@ const dict: Record<Lang, Record<string, string>> = {
 		'enq.doorstep':
 			'Musterbesuche in Gurgaon, Faridabad, Manesar, Sohna und Delhi NCR — ohne Verpflichtung.',
 		'msg.thanks': 'Vielen Dank, {name}. Wir melden uns innerhalb von 24 Stunden.',
-		'msg.validate': 'Bitte geben Sie Namen und E-Mail an, damit wir antworten können.',
+		'msg.validate': 'Bitte geben Sie Ihren Namen an, damit wir antworten können.',
 		'quick.wa': 'Per WhatsApp schreiben',
 		'quick.call': 'Anrufen',
 		'theme.light': 'Zum hellen Thema wechseln',
@@ -206,7 +206,7 @@ const dict: Record<Lang, Record<string, string>> = {
 
 const MSG_EN: Record<string, string> = {
 	'msg.thanks': 'Thank you, {name}. We’ll be in touch within 24 hours.',
-	'msg.validate': 'Please add your name and email so we can reply.'
+	'msg.validate': 'Please add your name so we can reply.'
 };
 
 export const lang = writable<Lang>('en');
