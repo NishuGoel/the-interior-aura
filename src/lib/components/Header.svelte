@@ -1,14 +1,11 @@
 <script lang="ts">
 	import { base } from '$app/paths';
-	import { lang, t, type Lang } from '$lib/i18n';
+	// ponytail: DE toggle removed for now; translations stay in i18n.ts, re-add the toggle to bring them back
+	import { t } from '$lib/i18n';
 	import { theme, setTheme } from '$lib/theme';
 
 	let scrollY = $state(0);
 	let menuOpen = $state(false);
-
-	function setLang(l: Lang) {
-		lang.set(l);
-	}
 
 	function toggleTheme() {
 		setTheme($theme === 'dark' ? 'light' : 'dark');
@@ -27,11 +24,6 @@
 				<a href="{base}/collections">{$t('nav.collections', 'Collections')}</a>
 				<a href="{base}/enquire" class="nav-cta">{$t('nav.enquire', 'Enquire')}</a>
 			</nav>
-			<div class="lang" role="group" aria-label="Language">
-				<button type="button" aria-pressed={$lang === 'en'} onclick={() => setLang('en')}>EN</button>
-				<span class="sep" aria-hidden="true"></span>
-				<button type="button" aria-pressed={$lang === 'de'} onclick={() => setLang('de')}>DE</button>
-			</div>
 			<button
 				class="theme-btn"
 				type="button"
