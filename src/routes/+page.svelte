@@ -309,7 +309,7 @@
 				<p class="ans">
 					{$t(
 						'faq.a6',
-						'Yes — we supply and fit for builders, designers and commercial projects. Write to theinterioraura@gmail.com; we reply within two working days.'
+						'Yes — we supply and fit for builders, designers and commercial projects. Write to theinterioraura@gmail.com; we reply within 24 hours.'
 					)}
 				</p>
 			</details>

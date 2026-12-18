@@ -34,7 +34,7 @@
 			`Name: ${name}\nPhone: ${phone}\nEmail: ${email}\nLocation: ${region}\nInterested in: ${interest}\n\n${message}`
 		);
 		window.location.href = `mailto:${company.email}?subject=${subject}&body=${body}`;
-		sent = $t('msg.thanks', 'Thank you, {name}. We’ll be in touch within two working days.').replace(
+		sent = $t('msg.thanks', 'Thank you, {name}. We’ll be in touch within 24 hours.').replace(
 			'{name}',
 			name.split(' ')[0]
 		);
@@ -138,7 +138,7 @@
 						{$t('form.send', 'Send enquiry')}
 					</button>
 					<p class="sent" role="status" aria-live="polite">{sent}</p>
-					<p class="form-note">{$t('form.note', 'We reply within two working days.')}</p>
+					<p class="form-note">{$t('form.note', 'We reply within 24 hours.')}</p>
 				</form>
 			</div>
 		</div>

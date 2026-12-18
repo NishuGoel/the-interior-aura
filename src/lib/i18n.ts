@@ -109,7 +109,7 @@ const dict: Record<Lang, Record<string, string>> = {
 		'form.about': 'Über den Raum',
 		'form.ph': 'Raum, ungefähre Größe, das gewünschte Gefühl, ein etwaiger Termin …',
 		'form.send': 'Anfrage senden',
-		'form.note': 'Wir antworten innerhalb von zwei Werktagen.',
+		'form.note': 'Wir antworten innerhalb von 24 Stunden.',
 		'foot.brandp': 'Oberflächen für Innenräume, mit Bedacht — von Hand in Indien gefertigt.',
 		'foot.col1h': 'Kollektionen',
 		'foot.col2h': 'Das Haus',
@@ -150,7 +150,7 @@ const dict: Record<Lang, Record<string, string>> = {
 		'enq.hours': 'Öffnungszeiten',
 		'enq.doorstep':
 			'Musterbesuche in Gurgaon, Faridabad, Manesar, Sohna und Delhi NCR — ohne Verpflichtung.',
-		'msg.thanks': 'Vielen Dank, {name}. Wir melden uns innerhalb von zwei Werktagen.',
+		'msg.thanks': 'Vielen Dank, {name}. Wir melden uns innerhalb von 24 Stunden.',
 		'msg.validate': 'Bitte geben Sie Namen und E-Mail an, damit wir antworten können.',
 		'quick.wa': 'Per WhatsApp schreiben',
 		'quick.call': 'Anrufen',
@@ -200,12 +200,12 @@ const dict: Record<Lang, Record<string, string>> = {
 			'Ja — bedruckte Tapeten nach Ihrem Motiv, gestaltete Decken, Heritage-Paneele. Ein Foto oder eine Skizze genügt als Anfang.',
 		'faq.q6': 'Arbeiten Sie mit Händlern und Projekten?',
 		'faq.a6':
-			'Ja, wir beliefern Bauträger, Innenarchitekten und Gewerbeprojekte. Schreiben Sie an theinterioraura@gmail.com — wir antworten innerhalb von zwei Werktagen.'
+			'Ja, wir beliefern Bauträger, Innenarchitekten und Gewerbeprojekte. Schreiben Sie an theinterioraura@gmail.com — wir antworten innerhalb von 24 Stunden.'
 	}
 };
 
 const MSG_EN: Record<string, string> = {
-	'msg.thanks': 'Thank you, {name}. We’ll be in touch within two working days.',
+	'msg.thanks': 'Thank you, {name}. We’ll be in touch within 24 hours.',
 	'msg.validate': 'Please add your name and email so we can reply.'
 };
 
