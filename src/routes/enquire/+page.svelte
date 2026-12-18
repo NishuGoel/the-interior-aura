@@ -73,7 +73,7 @@
 					<p>
 						{$t(
 							'enq.doorstep',
-							`Doorstep sampling across ${company.serviceAreas.join(', ')} — without charge.`
+							`Doorstep sampling across ${company.serviceAreas.join(', ')}.`
 						)}
 					</p>
 				</div>
