@@ -1,19 +1,7 @@
 <script lang="ts">
 	import { base } from '$app/paths';
 	import { collections, heroImage, atelierImage } from '$lib/data/company';
-
-	// Categories without their own collection page lead to the enquiry form.
-	const categories = [
-		{ name: 'Floorings', term: 'Underfoot', href: '/collections/flooring' },
-		{ name: 'Wallpapers', term: 'Pattern & colour', href: '/collections/walls' },
-		{ name: 'Wall Panels', term: 'Texture & depth', href: '/collections/walls' },
-		{ name: 'Window Blinds', term: 'Light, controlled', href: '/enquire' },
-		{ name: 'Carpet Floorings', term: 'The soft layer', href: '/collections/carpets' },
-		{ name: 'Deckings', term: 'Outdoors', href: '/enquire' },
-		{ name: 'False Ceilings', term: 'The fifth wall', href: '/collections/ceilings' },
-		{ name: 'Glass Films', term: 'Privacy & glow', href: '/enquire' },
-		{ name: 'Wall Paints & Textures', term: 'Colour & finish', href: '/enquire' }
-	];
+	import CategoryStrip from '$lib/components/CategoryStrip.svelte';
 	import { t } from '$lib/i18n';
 	import { reveal } from '$lib/actions/reveal';
 </script>
@@ -73,20 +61,7 @@
 	</div>
 </div>
 
-<!-- Category directory — everything we supply, drifting past; pauses on hover -->
-<nav class="directory" aria-label={$t('dir.eyebrow', 'Go straight to')}>
-	<div class="track">
-		{#each [0, 1] as copy}
-			{#each categories as c, i}
-				<a href="{base}{c.href}" aria-hidden={copy === 1} tabindex={copy === 1 ? -1 : undefined}>
-					<div class="no">{String(i + 1).padStart(2, '0')}</div>
-					<div class="nm">{c.name}</div>
-					<div class="tm">{c.term}</div>
-				</a>
-			{/each}
-		{/each}
-	</div>
-</nav>
+<CategoryStrip />
 
 <!-- Collections / the layers -->
 <section class="section plaster" id="collections">

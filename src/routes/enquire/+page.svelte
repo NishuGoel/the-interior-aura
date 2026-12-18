@@ -1,5 +1,6 @@
 <script lang="ts">
-	import { company } from '$lib/data/company';
+	import { onMount } from 'svelte';
+	import { company, categories } from '$lib/data/company';
 	import { t, lang } from '$lib/i18n';
 
 	let name = $state('');
@@ -9,19 +10,13 @@
 	let quantity = $state('');
 	const roles = ['Homeowner', 'Interior designer', 'Architect', 'Reseller / dealer'];
 	let role = $state(roles[0]);
-	const interests = [
-		'Floorings',
-		'Wallpapers',
-		'Wall Panels',
-		'Window Blinds',
-		'Carpet Floorings',
-		'Deckings',
-		'False Ceilings',
-		'Glass Films',
-		'Wall Paints & Textures',
-		'Other'
-	];
+	const interests = [...categories.map((c) => c.name), 'Other'];
 	let interest = $state(interests[0]);
+	// Category links elsewhere on the site arrive as /enquire?interest=<name>.
+	onMount(() => {
+		const q = new URLSearchParams(location.search).get('interest');
+		if (q && interests.includes(q)) interest = q;
+	});
 	let message = $state('');
 	let sent = $state('');
 

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { base } from '$app/paths';
-	import { company, collections } from '$lib/data/company';
+	import { company, categories } from '$lib/data/company';
 	import { t } from '$lib/i18n';
 </script>
 
@@ -18,9 +18,9 @@
 			</div>
 			<div class="foot-cols">
 				<div class="foot-col">
-					<h4>{$t('foot.col1h', 'Collections')}</h4>
-					{#each collections as c}
-						<a href="{base}/collections/{c.slug}">{$t(`col.${c.slug}.title`, c.shortTitle)}</a>
+					<h4>{$t('foot.col1h', 'Categories')}</h4>
+					{#each categories as c}
+						<a href="{base}{c.href}">{c.name}</a>
 					{/each}
 				</div>
 				<div class="foot-col">

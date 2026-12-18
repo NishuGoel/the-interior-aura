@@ -3,13 +3,14 @@
 	import { collections } from '$lib/data/company';
 	import { t } from '$lib/i18n';
 	import { reveal } from '$lib/actions/reveal';
+	import CategoryStrip from '$lib/components/CategoryStrip.svelte';
 </script>
 
 <svelte:head>
 	<title>The Collections — The Interior Aura</title>
 	<meta
 		name="description"
-		content="Four surface collections — flooring, walls, ceilings, carpets & textiles — carefully sourced from trusted makers, in Gurugram, India."
+		content="Floorings, wallpapers, wall panels, window blinds, carpets, deckings, false ceilings, glass films and wall paints — carefully sourced from trusted makers, in Gurugram, India."
 	/>
 </svelte:head>
 
@@ -26,6 +27,8 @@
 		</p>
 	</div>
 </section>
+
+<CategoryStrip />
 
 <section class="section plaster tight">
 	<div class="wrap">

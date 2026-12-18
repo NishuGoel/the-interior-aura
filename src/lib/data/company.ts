@@ -21,6 +21,21 @@ export const company = {
 	hours: 'Tue – Sun: 11:00 AM – 7:30 PM'
 };
 
+// The nine categories shown site-wide (homepage strip, footer, enquiry form).
+// Categories without their own collection page lead to the enquiry form, pre-selected.
+const enq = (name: string) => `/enquire?interest=${encodeURIComponent(name)}`;
+export const categories = [
+	{ name: 'Floorings', term: 'Underfoot', href: '/collections/flooring' },
+	{ name: 'Wallpapers', term: 'Pattern & colour', href: '/collections/walls' },
+	{ name: 'Wall Panels', term: 'Texture & depth', href: '/collections/walls' },
+	{ name: 'Window Blinds', term: 'Light, controlled', href: enq('Window Blinds') },
+	{ name: 'Carpet Floorings', term: 'The soft layer', href: '/collections/carpets' },
+	{ name: 'Deckings', term: 'Outdoors', href: enq('Deckings') },
+	{ name: 'False Ceilings', term: 'The fifth wall', href: '/collections/ceilings' },
+	{ name: 'Glass Films', term: 'Privacy & glow', href: enq('Glass Films') },
+	{ name: 'Wall Paints & Textures', term: 'Colour & finish', href: enq('Wall Paints & Textures') }
+];
+
 export interface Product {
 	name: string;
 	nameDe: string;
