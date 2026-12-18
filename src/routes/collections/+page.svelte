@@ -37,7 +37,11 @@
 				<div class="entry-media">
 					<a href="{base}/collections/{c.slug}">
 						<div class="plate">
+							{#if c.image}
 							<img class="scene" src="{base}{c.image}" alt={c.title} loading="lazy" />
+						{:else}
+							<div class="scene {c.scene}" aria-hidden="true"></div>
+						{/if}
 							<div class="shade" aria-hidden="true"></div>
 							<span class="plno">{$t(`col.${c.slug}.pl`, c.plate)}</span>
 						</div>

@@ -8,6 +8,7 @@
 
 	let c = $derived(data.collection);
 	let others = $derived(collections.filter((o) => o.slug !== c.slug));
+	let enquireHref = $derived(c.interest ? `/enquire?interest=${encodeURIComponent(c.interest)}` : '/enquire');
 	let imgFailed = $state<Record<string, boolean>>({});
 </script>
 
@@ -22,7 +23,7 @@
 		<span class="eyebrow">{$t(`col.${c.slug}.layer`, c.layerNo)} {$t(`col.${c.slug}.term`, c.term)}</span>
 		<h1><em>{$t(`col.${c.slug}.title`, c.title)}</em></h1>
 		<p class="lede">{$t(`col.${c.slug}.desc`, c.description)}</p>
-		<a href="{base}/enquire" class="btn btn-line" style="margin-top:32px;">
+		<a href="{base}{enquireHref}" class="btn btn-line" style="margin-top:32px;">
 			{$t('pieces.cta', 'Need a catalogue or a quote?')}
 		</a>
 	</div>
@@ -39,6 +40,7 @@
 			</p>
 		</div>
 
+		{#if c.products.length}
 		<div class="pieces">
 			{#each c.products as p}
 				<div class="piece" use:reveal>
@@ -66,12 +68,16 @@
 			{/each}
 		</div>
 
+		{/if}
+
+		{#if c.products.length}
 		<p class="price-note">
 			{$t(
 				'pieces.note',
 				'Prices are indicative starting rates and settle with design, quality and quantity — we will always quote the room, not the brochure. Samples and measurement at your doorstep, without charge.'
 			)}
 		</p>
+		{/if}
 
 		{#if c.note}
 			<p class="price-note" style="margin-top:10px;">{c.note}</p>
@@ -81,7 +87,7 @@
 			<h3 style="font-family:var(--serif);font-weight:400;font-size:24px;color:var(--clay);margin:0 0 16px;">
 				{$t('pieces.cta', 'Need a catalogue or a quote?')}
 			</h3>
-			<a href="{base}/enquire" class="btn btn-ink">{$t('pieces.ctabtn', 'Send an enquiry')}</a>
+			<a href="{base}{enquireHref}" class="btn btn-ink">{$t('pieces.ctabtn', 'Send an enquiry')}</a>
 		</div>
 	</div>
 </section>

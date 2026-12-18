@@ -85,7 +85,11 @@
 			<article class="entry {i % 2 === 1 ? 'flip' : ''}" use:reveal>
 				<a class="entry-media" href="{base}/collections/{c.slug}" tabindex="-1" aria-hidden="true" style="display:block;">
 					<div class="plate">
-						<img class="scene" src="{base}{c.image}" alt={c.title} loading="lazy" />
+						{#if c.image}
+							<img class="scene" src="{base}{c.image}" alt={c.title} loading="lazy" />
+						{:else}
+							<div class="scene {c.scene}" aria-hidden="true"></div>
+						{/if}
 						<div class="shade" aria-hidden="true"></div>
 						<span class="plno">{$t(`col.${c.slug}.pl`, c.plate)}</span>
 					</div>

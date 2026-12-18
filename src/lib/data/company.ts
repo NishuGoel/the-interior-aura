@@ -22,18 +22,17 @@ export const company = {
 };
 
 // The nine categories shown site-wide (homepage strip, footer, enquiry form).
-// Categories without their own collection page lead to the enquiry form, pre-selected.
-const enq = (name: string) => `/enquire?interest=${encodeURIComponent(name)}`;
+// Every category has its own collection page.
 export const categories = [
 	{ name: 'Floorings', term: 'Underfoot', href: '/collections/flooring' },
 	{ name: 'Wallpapers', term: 'Pattern & colour', href: '/collections/walls' },
 	{ name: 'Wall Panels', term: 'Texture & depth', href: '/collections/walls' },
-	{ name: 'Window Blinds', term: 'Light, controlled', href: enq('Window Blinds') },
+	{ name: 'Window Blinds', term: 'Light, controlled', href: '/collections/blinds' },
 	{ name: 'Carpet Floorings', term: 'The soft layer', href: '/collections/carpets' },
-	{ name: 'Deckings', term: 'Outdoors', href: enq('Deckings') },
+	{ name: 'Deckings', term: 'Outdoors', href: '/collections/deckings' },
 	{ name: 'False Ceilings', term: 'The fifth wall', href: '/collections/ceilings' },
-	{ name: 'Glass Films', term: 'Privacy & glow', href: enq('Glass Films') },
-	{ name: 'Wall Paints & Textures', term: 'Colour & finish', href: enq('Wall Paints & Textures') }
+	{ name: 'Glass Films', term: 'Privacy & glow', href: '/collections/glass-films' },
+	{ name: 'Wall Paints & Textures', term: 'Colour & finish', href: '/collections/paints' }
 ];
 
 export interface Product {
@@ -53,12 +52,14 @@ export interface Collection {
 	layerNo: string;
 	plate: string;
 	/** Photograph shown in this collection's plate on the home and overview pages. */
-	image: string;
+	image?: string;
 	term: string;
 	description: string;
 	kinds: string;
 	scene: 'scene-warm' | 'scene-clay' | 'scene-green' | 'scene-stone' | 'scene-soft';
 	darkPlate: boolean;
+	/** Enquiry-form category pre-selected from this collection's page. */
+	interest?: string;
 	/** Optional extra line shown under the price list. */
 	note?: string;
 	products: Product[];
@@ -277,6 +278,67 @@ export const collections: Collection[] = [
 				unit: 'sq ft'
 			}
 		]
+	},
+	{
+		slug: 'blinds',
+		title: 'Window Blinds',
+		shortTitle: 'Window Blinds',
+		layerNo: 'Layer v',
+		plate: 'Window Blinds',
+		term: '— light, controlled',
+		description:
+			'The window is the room’s dimmer switch. Blinds that filter, soften or shut out the day — fitted to the frame, not the brochure.',
+		kinds: 'Roller Blinds · Zebra Blinds · Venetian Blinds · Roman Blinds · Made to Measure',
+		interest: 'Window Blinds',
+		scene: 'scene-stone',
+		darkPlate: true,
+		products: []
+	},
+	{
+		slug: 'deckings',
+		title: 'Deckings',
+		shortTitle: 'Deckings',
+		layerNo: 'Layer vi',
+		plate: 'Deckings',
+		image: '/images/deck.jpg',
+		term: '— outdoors',
+		description:
+			'Floors for the open air — terraces, balconies and gardens, built to take sun and weather without losing their warmth.',
+		kinds: 'WPC Decking · Outdoor Flooring · Balcony & Terrace Decks',
+		interest: 'Deckings',
+		scene: 'scene-warm',
+		darkPlate: true,
+		products: []
+	},
+	{
+		slug: 'glass-films',
+		title: 'Glass Films',
+		shortTitle: 'Glass Films',
+		layerNo: 'Layer vii',
+		plate: 'Glass Films',
+		term: '— privacy & glow',
+		description:
+			'Privacy, softened light and a finished look for glass — doors, partitions and windows, applied cleanly to the pane.',
+		kinds: 'Frosted Films · Decorative Films · Privacy Films',
+		interest: 'Glass Films',
+		scene: 'scene-soft',
+		darkPlate: true,
+		products: []
+	},
+	{
+		slug: 'paints',
+		title: 'Wall Paints & Textures',
+		shortTitle: 'Wall Paints & Textures',
+		layerNo: 'Layer viii',
+		plate: 'Wall Paints & Textures',
+		term: '— colour & finish',
+		description:
+			'Colour and finish, the oldest way to change a room. From quiet, even coats to textured walls with depth and shadow.',
+		kinds: 'Interior Paints · Textured Finishes · Feature Walls',
+		interest: 'Wall Paints & Textures',
+		scene: 'scene-clay',
+		darkPlate: false,
+		products: []
 	}
 ];
 
