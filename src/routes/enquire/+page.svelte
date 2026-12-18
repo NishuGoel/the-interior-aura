@@ -7,6 +7,8 @@
 	let email = $state('');
 	let city = $state('');
 	let quantity = $state('');
+	const roles = ['Homeowner', 'Interior designer', 'Architect', 'Reseller / dealer'];
+	let role = $state(roles[0]);
 	const interests = [
 		'Floorings',
 		'Wallpapers',
@@ -27,7 +29,7 @@
 	let honey = $state(''); // hidden field: bots fill it, people don't
 
 	const details = () =>
-		`Enquiry: ${interest}\nName: ${name}\nPhone: ${phone}\nEmail: ${email}\nCity: ${city}\nQuantity: ${quantity}\n\n${message}`;
+		`Enquiry: ${interest}\nName: ${name} (${role})\nPhone: ${phone}\nEmail: ${email}\nCity: ${city}\nQuantity: ${quantity}\n\n${message}`;
 	const waHref = $derived(
 		`https://wa.me/${company.phone.replace(/\D/g, '')}?text=${encodeURIComponent(details())}`
 	);
@@ -59,6 +61,7 @@
 					Name: name,
 					Phone: phone,
 					email, // lowercase: Web3Forms uses it as the reply-to address
+					'I am a': role,
 					City: city,
 					Quantity: quantity,
 					'Interested in': interest,
@@ -151,6 +154,14 @@
 							<label for="city">{$t('form.city', 'City')}</label>
 							<input id="city" name="city" type="text" autocomplete="address-level2" bind:value={city} required />
 						</div>
+					</div>
+					<div class="field">
+						<label for="role">{$t('form.role', 'I am a')}</label>
+						<select id="role" name="role" bind:value={role}>
+							{#each roles as r}
+								<option value={r}>{r}</option>
+							{/each}
+						</select>
 					</div>
 					<div class="two">
 						<div class="field">
