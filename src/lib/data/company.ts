@@ -1,4 +1,4 @@
-// Pricing note: flooring rates (Dec 2026) and the ₹40/sq ft nylon carpet rate are confirmed by the business;
+// Pricing note: flooring and walls rates (Dec 2026) and the ₹40/sq ft nylon carpet rate are confirmed by the business;
 // the carpet rate also appears on the company's
 // public IndiaMART listing. All other prices are indicative Gurgaon-market
 // starting rates ("from ₹X") — adjust here as the business confirms its list.
@@ -157,47 +157,54 @@ export const collections: Collection[] = [
 		description:
 			'Where a room finds its character. From the barely-there to the unmistakably ornate, made to your wall and your mood.',
 		kinds:
-			'Designer & imported wallpaper · PVC & WPC panelling · charcoal & louvered panels · custom and royal patterns',
+			'PVC, WPC, CPC & charcoal panels · CPC & WPC sheets · Indian & imported wallpapers · customised wallpapers & canvas · French mouldings',
 		scene: 'scene-clay',
 		darkPlate: false,
 		products: [
 			{
-				name: 'Designer Wallpaper',
-				nameDe: 'Designertapeten',
-				description:
-					'Brand and imported papers — botanical, geometric, jewel-toned. Washable, long-lived.',
-				descriptionDe: 'Marken- und Importtapeten — botanisch, geometrisch, in Juwelentönen. Abwaschbar und langlebig.',
-				image: '/images/wallpaper-designer.jpg',
-				price: 'from ₹1,500',
-				unit: 'roll'
-			},
-			{
-				name: 'Custom-Printed Murals',
-				nameDe: 'Individuell bedruckte Wandbilder',
-				description: 'Your artwork, photograph or pattern, printed to the exact wall.',
-				descriptionDe: 'Ihr Motiv, Foto oder Muster, passgenau auf die Wand gedruckt.',
-				image: '/images/wallpaper-custom.jpg',
-				price: 'from ₹80',
-				unit: 'sq ft'
-			},
-			{
-				name: 'PVC & WPC Panelling',
-				nameDe: 'PVC- & WPC-Paneele',
-				description:
-					'Fluted, louvered and wood-grain panels — moisture-proof and made to meet cleanly.',
-				descriptionDe: 'Geriffelte, Lamellen- und Holzdekor-Paneele — feuchtigkeitsbeständig und sauber gefügt.',
+				name: 'Designer PVC, WPC, CPC & Charcoal Panels',
+				nameDe: 'Designer-Paneele aus PVC, WPC, CPC & Charcoal',
+				description: 'Fluted, louvered and textured wall panels in a wide range of designs and finishes.',
+				descriptionDe: 'Geriffelte, Lamellen- und Strukturpaneele in vielen Designs und Oberflächen.',
 				image: '/images/panelling.jpg',
-				price: 'from ₹60',
+				price: '₹60 – ₹500',
 				unit: 'sq ft'
 			},
 			{
-				name: 'HD & Vinyl-Backed Paper',
-				nameDe: 'HD- & vinylkaschierte Tapeten',
-				description: 'Heavy-duty textured papers for commercial walls and high-touch rooms.',
-				descriptionDe: 'Robuste Strukturtapeten für gewerbliche Wände und stark beanspruchte Räume.',
-				image: '/images/wallpaper-hd.jpg',
-				price: 'from ₹2,200',
-				unit: 'roll'
+				name: 'CPC & WPC Sheets',
+				nameDe: 'CPC- & WPC-Platten',
+				description: 'Large-format sheets for clean, seamless wall cladding.',
+				descriptionDe: 'Großformatige Platten für eine saubere, fugenarme Wandverkleidung.',
+				image: '/images/sheets.jpg',
+				price: '₹150',
+				unit: 'sq ft'
+			},
+			{
+				name: 'Indian & Imported Wallpapers',
+				nameDe: 'Indische & importierte Tapeten',
+				description: 'Wallpapers from Indian and international collections — botanical, geometric, textured.',
+				descriptionDe: 'Tapeten aus indischen und internationalen Kollektionen — botanisch, geometrisch, strukturiert.',
+				image: '/images/wallpaper-designer.jpg',
+				price: '₹70',
+				unit: 'sq ft'
+			},
+			{
+				name: 'Customised Wallpapers & Canvas',
+				nameDe: 'Individuelle Tapeten & Leinwand',
+				description: 'Your artwork, photograph or pattern, printed to the exact wall — on wallpaper or canvas.',
+				descriptionDe: 'Ihr Motiv, Foto oder Muster, passgenau gedruckt — auf Tapete oder Leinwand.',
+				image: '/images/wallpaper-custom.jpg',
+				price: '₹100',
+				unit: 'sq ft'
+			},
+			{
+				name: 'French Mouldings',
+				nameDe: 'Französische Zierleisten',
+				description: 'Decorative wall mouldings for a classic, panelled look.',
+				descriptionDe: 'Dekorative Wandleisten für einen klassischen, kassettierten Look.',
+				image: '/images/mouldings.jpg',
+				price: '₹100',
+				unit: 'running ft'
 			}
 		]
 	},

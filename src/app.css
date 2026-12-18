@@ -614,7 +614,7 @@ nav.main a.nav-cta:hover {
 }
 .piece p {
 	font-size: 13.5px;
-	color: var(--clay-dim);
+	color: #5a4f43;
 	margin: 10px 0 0;
 	max-width: 34ch;
 }
