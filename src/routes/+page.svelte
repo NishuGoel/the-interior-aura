@@ -1,6 +1,19 @@
 <script lang="ts">
 	import { base } from '$app/paths';
 	import { collections, heroImage, atelierImage } from '$lib/data/company';
+
+	// Categories without their own collection page lead to the enquiry form.
+	const categories = [
+		{ name: 'Floorings', term: 'Underfoot', href: '/collections/flooring' },
+		{ name: 'Wallpapers', term: 'Pattern & colour', href: '/collections/walls' },
+		{ name: 'Wall Panels', term: 'Texture & depth', href: '/collections/walls' },
+		{ name: 'Window Blinds', term: 'Light, controlled', href: '/enquire' },
+		{ name: 'Carpet Floorings', term: 'The soft layer', href: '/collections/carpets' },
+		{ name: 'Deckings', term: 'Outdoors', href: '/collections/flooring' },
+		{ name: 'False Ceilings', term: 'The fifth wall', href: '/collections/ceilings' },
+		{ name: 'Glass Films', term: 'Privacy & glow', href: '/enquire' },
+		{ name: 'Wall Paints & Textures', term: 'Colour & finish', href: '/enquire' }
+	];
 	import { t } from '$lib/i18n';
 	import { reveal } from '$lib/actions/reveal';
 </script>
@@ -55,23 +68,23 @@
 			<span>{$t('prov.1.pre', 'Sourced from')} <b>{$t('prov.1.b', 'trusted makers')}</b></span>
 			<span>{$t('prov.2.pre', 'Chosen for')} <b>{$t('prov.2.b', 'quality')}</b></span>
 			<span>{$t('prov.3.pre', 'Delivered & fitted')} <b>{$t('prov.3.b', 'with care')}</b></span>
-			<span>{$t('prov.4.pre', 'Made')} <b>{$t('prov.4.b', 'to travel')}</b></span>
+			<span>{$t('prov.4.pre', 'Serving')} <b>{$t('prov.4.b', 'Delhi NCR')}</b></span>
 		</div>
 	</div>
 </div>
 
-<!-- Collections directory — everything the house makes, one glance -->
+<!-- Category directory — everything we supply, drifting past; pauses on hover -->
 <nav class="directory" aria-label={$t('dir.eyebrow', 'Go straight to')}>
-	<div class="wrap" style="padding:0;">
-		<div class="cells">
-			{#each collections as c}
-				<a href="{base}/collections/{c.slug}">
-					<div class="no">{c.layerNo}</div>
-					<div class="nm">{$t(`col.${c.slug}.title`, c.title)}</div>
-					<div class="tm">{$t(`col.${c.slug}.term`, c.term).replace('— ', '')}</div>
+	<div class="track">
+		{#each [0, 1] as copy}
+			{#each categories as c, i}
+				<a href="{base}{c.href}" aria-hidden={copy === 1} tabindex={copy === 1 ? -1 : undefined}>
+					<div class="no">{String(i + 1).padStart(2, '0')}</div>
+					<div class="nm">{c.name}</div>
+					<div class="tm">{c.term}</div>
 				</a>
 			{/each}
-		</div>
+		{/each}
 	</div>
 </nav>
 
