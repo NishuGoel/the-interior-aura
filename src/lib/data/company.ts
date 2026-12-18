@@ -76,7 +76,7 @@ export const collections: Collection[] = [
 		description:
 			'The plane you live on, and the one a room is judged by first. Warm, quiet, and built to last a generation.',
 		kinds:
-			'Real wood · laminate · SPC stone polymer composite · PVC adhesive flooring — in straight plank, herringbone & chevron',
+			'Real Wood · Laminate · SPC Stone Polymer Composite · PVC Adhesive Flooring — in Straight Plank, Herringbone & Chevron',
 		note: 'Flooring accessories such as skirting, profiles and underlay come separately and are quoted on top of these rates.',
 		scene: 'scene-warm',
 		darkPlate: true,
@@ -157,7 +157,7 @@ export const collections: Collection[] = [
 		description:
 			'Where a room finds its character. From the barely-there to the unmistakably ornate, made to your wall and your mood.',
 		kinds:
-			'PVC, WPC, CPC & charcoal panels · CPC & WPC sheets · Indian & imported wallpapers · customised wallpapers & canvas · French mouldings',
+			'PVC, WPC, CPC & Charcoal Panels · CPC & WPC Sheets · Indian & Imported Wallpapers · Customised Wallpapers & Canvas · French Mouldings',
 		scene: 'scene-clay',
 		darkPlate: false,
 		products: [
@@ -218,7 +218,7 @@ export const collections: Collection[] = [
 		term: '— the fifth wall',
 		description:
 			'The surface most rooms forget. Dressed well, it is the difference between a space and a setting.',
-		kinds: 'PVC & WPC ceiling panels · decorative false ceilings · grid systems · feature ceiling work',
+		kinds: 'PVC & WPC Ceiling Panels · Decorative False Ceilings · Grid Systems · Feature Ceiling Work',
 		scene: 'scene-green',
 		darkPlate: true,
 		products: [
@@ -254,7 +254,7 @@ export const collections: Collection[] = [
 		description:
 			'The final layer, and the one you feel. Warmth, hush and texture that turn a finished room into a lived-in one.',
 		kinds:
-			'Designer & printed carpets · modular carpet tiles · wall-to-wall · hand-loom floor pieces',
+			'Designer & Printed Carpets · Modular Carpet Tiles · Wall-to-Wall · Hand-Loom Floor Pieces',
 		scene: 'scene-soft',
 		darkPlate: true,
 		products: [
