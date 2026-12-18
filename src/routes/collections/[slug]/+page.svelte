@@ -22,6 +22,9 @@
 		<span class="eyebrow">{$t(`col.${c.slug}.layer`, c.layerNo)} {$t(`col.${c.slug}.term`, c.term)}</span>
 		<h1><em>{$t(`col.${c.slug}.title`, c.title)}</em></h1>
 		<p class="lede">{$t(`col.${c.slug}.desc`, c.description)}</p>
+		<a href="{base}/enquire" class="btn btn-line" style="margin-top:32px;">
+			{$t('pieces.cta', 'Need a catalogue or a quote?')}
+		</a>
 	</div>
 </section>
 
@@ -74,8 +77,11 @@
 			<p class="price-note" style="margin-top:10px;">{c.note}</p>
 		{/if}
 
-		<div style="margin-top:70px;">
-			<a href="{base}/enquire" class="btn btn-ink">{$t('nav.enquire', 'Enquire')}</a>
+		<div style="margin-top:40px;">
+			<h3 style="font-family:var(--serif);font-weight:400;font-size:24px;color:var(--clay);margin:0 0 16px;">
+				{$t('pieces.cta', 'Need a catalogue or a quote?')}
+			</h3>
+			<a href="{base}/enquire" class="btn btn-ink">{$t('pieces.ctabtn', 'Send an enquiry')}</a>
 		</div>
 	</div>
 </section>
