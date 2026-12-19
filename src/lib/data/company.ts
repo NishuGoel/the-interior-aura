@@ -340,6 +340,41 @@ export const collections: Collection[] = [
 		scene: 'scene-clay',
 		darkPlate: false,
 		products: []
+	},
+	{
+		slug: 'spc',
+		title: 'SPC Flooring (Stone Polymer Composite)',
+		shortTitle: 'SPC Flooring',
+		layerNo: 'Layer ix',
+		plate: 'SPC Flooring',
+		image: '/images/spc.jpg',
+		term: '— waterproof & firm',
+		description:
+			'Stone polymer composite flooring — fully waterproof, firm underfoot and quiet, with a click-lock fit. Made for kitchens, baths and busy rooms.',
+		kinds: 'SPC Straight Plank · SPC Herringbone · Click-Lock · Fully Waterproof',
+		interest: 'Floorings',
+		scene: 'scene-stone',
+		darkPlate: true,
+		products: [
+			{
+				name: 'SPC, Straight Plank',
+				nameDe: 'SPC, gerade Diele',
+				description: 'Stone polymer composite flooring — fully waterproof, with a click-lock fit.',
+				descriptionDe: 'Stein-Polymer-Verbundboden — vollständig wasserfest, mit Klicksystem.',
+				image: '/images/spc.jpg',
+				price: '₹160',
+				unit: 'sq ft'
+			},
+			{
+				name: 'SPC, Herringbone',
+				nameDe: 'SPC, Fischgrät',
+				description: 'Stone polymer composite flooring laid in a herringbone pattern — waterproof, with character.',
+				descriptionDe: 'Stein-Polymer-Verbundboden im Fischgrätmuster — wasserfest, mit Charakter.',
+				image: '/images/spc.jpg',
+				price: '₹200',
+				unit: 'sq ft'
+			}
+		]
 	}
 ];
 
