@@ -139,8 +139,9 @@ nav.main {
 nav.main a {
 	font-size: 12px;
 	letter-spacing: 0.18em;
+	font-weight: 500;
 	text-transform: uppercase;
-	color: var(--fg-dim);
+	color: var(--fg);
 	position: relative;
 	padding: 6px 0;
 	transition: color 0.3s;
@@ -162,8 +163,8 @@ nav.main a:hover::after {
 	width: 100%;
 }
 nav.main a.nav-cta {
-	border: 1px solid var(--line);
-	color: var(--bronze);
+	border: 1px solid var(--fg);
+	color: var(--fg);
 	padding: 10px 20px;
 }
 nav.main a.nav-cta::after {
@@ -186,9 +187,10 @@ nav.main a.nav-cta:hover {
 	font-family: var(--sans);
 	font-size: 11px;
 	letter-spacing: 0.14em;
+	font-weight: 500;
 	background: none;
 	border: 0;
-	color: var(--fg-dim);
+	color: var(--fg);
 	padding: 7px 11px;
 	cursor: pointer;
 	transition: 0.3s;
@@ -231,8 +233,9 @@ nav.main a.nav-cta:hover {
 	padding: 13px 40px;
 	font-size: 13px;
 	letter-spacing: 0.18em;
+	font-weight: 500;
 	text-transform: uppercase;
-	color: var(--fg-dim);
+	color: var(--fg);
 }
 .mobile-nav a:hover {
 	color: var(--fg);
@@ -1188,9 +1191,9 @@ table.compare .from {
 /* theme toggle */
 .theme-btn {
 	background: none;
-	border: 1px solid var(--line-soft);
+	border: 1px solid var(--fg);
 	border-radius: 1px;
-	color: var(--fg-dim);
+	color: var(--fg);
 	width: 32px;
 	height: 32px;
 	display: flex;
