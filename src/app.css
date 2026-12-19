@@ -1226,3 +1226,20 @@ table.compare .from {
 	);
 	pointer-events: none;
 }
+
+/* home hero buttons: darker, clearer text */
+.hero .btn {
+	font-weight: 500;
+}
+.hero .btn-solid {
+	background: var(--fg);
+	color: var(--bg);
+}
+.hero .btn-solid:hover {
+	background: var(--bronze);
+	color: var(--ink);
+}
+.hero .btn-line {
+	border-color: var(--fg);
+	color: var(--fg);
+}
