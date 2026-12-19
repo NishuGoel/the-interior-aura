@@ -93,7 +93,7 @@ const dict: Record<Lang, Record<string, string>> = {
 		'col.paints.kinds': 'Innenfarben · Strukturoberflächen · Akzentwände',
 		'col.paints.more': 'Wandfarben entdecken',
 		'col.paints.pl': 'Wandfarben & Strukturputz',
-		'col.spc.layer': 'Schicht ix',
+		'col.spc.layer': 'Schicht ii',
 		'col.spc.title': 'SPC-Boden (Stein-Polymer-Verbund)',
 		'col.spc.term': '— wasserfest & fest',
 		'col.spc.desc':
@@ -154,7 +154,7 @@ const dict: Record<Lang, Record<string, string>> = {
 		'foot.city': 'Gurugram, Indien',
 		'foot.rights': 'Alle Rechte vorbehalten.',
 		'col.flooring.layer': 'Schicht i',
-		'col.walls.layer': 'Schicht ii',
+		'col.walls.layer': 'Schicht ix',
 		'col.ceilings.layer': 'Schicht iii',
 		'col.carpets.layer': 'Schicht iv',
 		'col.flooring.pl': 'Pl. 02 — Böden',

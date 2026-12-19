@@ -149,64 +149,37 @@ export const collections: Collection[] = [
 		]
 	},
 	{
-		slug: 'walls',
-		title: 'Walls',
-		shortTitle: 'Walls & Wallpaper',
+		slug: 'spc',
+		title: 'SPC Flooring (Stone Polymer Composite)',
+		shortTitle: 'SPC Flooring',
 		layerNo: 'Layer ii',
-		plate: 'Pl. 03 — Walls',
-		image: '/images/plate-walls.jpg',
-		term: '— the vertical plane',
+		plate: 'SPC Flooring',
+		image: '/images/spc.jpg',
+		term: '— waterproof & firm',
 		description:
-			'Where a room finds its character. From the barely-there to the unmistakably ornate, made to your wall and your mood.',
-		kinds:
-			'PVC, WPC, CPC & Charcoal Panels · CPC & WPC Sheets · Indian & Imported Wallpapers · Customised Wallpapers & Canvas · French Mouldings',
-		scene: 'scene-clay',
-		darkPlate: false,
+			'Stone polymer composite flooring — fully waterproof, firm underfoot and quiet, with a click-lock fit. Made for kitchens, baths and busy rooms.',
+		kinds: 'SPC Straight Plank · SPC Herringbone · Click-Lock · Fully Waterproof',
+		interest: 'Floorings',
+		scene: 'scene-stone',
+		darkPlate: true,
 		products: [
 			{
-				name: 'Designer PVC, WPC, CPC & Charcoal Panels',
-				nameDe: 'Designer-Paneele aus PVC, WPC, CPC & Charcoal',
-				description: 'Fluted, louvered and textured wall panels in a wide range of designs and finishes.',
-				descriptionDe: 'Geriffelte, Lamellen- und Strukturpaneele in vielen Designs und Oberflächen.',
-				image: '/images/panelling.jpg',
-				price: '₹60 – ₹500',
+				name: 'SPC, Straight Plank',
+				nameDe: 'SPC, gerade Diele',
+				description: 'Stone polymer composite flooring — fully waterproof, with a click-lock fit.',
+				descriptionDe: 'Stein-Polymer-Verbundboden — vollständig wasserfest, mit Klicksystem.',
+				image: '/images/spc.jpg',
+				price: '₹160',
 				unit: 'sq ft'
 			},
 			{
-				name: 'CPC & WPC Sheets',
-				nameDe: 'CPC- & WPC-Platten',
-				description: 'Large-format sheets for clean, seamless wall cladding.',
-				descriptionDe: 'Großformatige Platten für eine saubere, fugenarme Wandverkleidung.',
-				image: '/images/sheets.jpg',
-				price: '₹150',
+				name: 'SPC, Herringbone',
+				nameDe: 'SPC, Fischgrät',
+				description: 'Stone polymer composite flooring laid in a herringbone pattern — waterproof, with character.',
+				descriptionDe: 'Stein-Polymer-Verbundboden im Fischgrätmuster — wasserfest, mit Charakter.',
+				image: '/images/spc.jpg',
+				price: '₹200',
 				unit: 'sq ft'
-			},
-			{
-				name: 'Indian & Imported Wallpapers',
-				nameDe: 'Indische & importierte Tapeten',
-				description: 'Wallpapers from Indian and international collections — botanical, geometric, textured.',
-				descriptionDe: 'Tapeten aus indischen und internationalen Kollektionen — botanisch, geometrisch, strukturiert.',
-				image: '/images/wallpaper-designer.jpg',
-				price: '₹70',
-				unit: 'sq ft'
-			},
-			{
-				name: 'Customised Wallpapers & Canvas',
-				nameDe: 'Individuelle Tapeten & Leinwand',
-				description: 'Your artwork, photograph or pattern, printed to the exact wall — on wallpaper or canvas.',
-				descriptionDe: 'Ihr Motiv, Foto oder Muster, passgenau gedruckt — auf Tapete oder Leinwand.',
-				image: '/images/wallpaper-custom.jpg',
-				price: '₹100',
-				unit: 'sq ft'
-			},
-			{
-				name: 'French Mouldings',
-				nameDe: 'Französische Zierleisten',
-				description: 'Decorative wall mouldings for a classic, panelled look.',
-				descriptionDe: 'Dekorative Wandleisten für einen klassischen, kassettierten Look.',
-				image: '/images/mouldings.jpg',
-				price: '₹100',
-				unit: 'running ft'
 			}
 		]
 	},
@@ -342,37 +315,64 @@ export const collections: Collection[] = [
 		products: []
 	},
 	{
-		slug: 'spc',
-		title: 'SPC Flooring (Stone Polymer Composite)',
-		shortTitle: 'SPC Flooring',
+		slug: 'walls',
+		title: 'Walls',
+		shortTitle: 'Walls & Wallpaper',
 		layerNo: 'Layer ix',
-		plate: 'SPC Flooring',
-		image: '/images/spc.jpg',
-		term: '— waterproof & firm',
+		plate: 'Pl. 03 — Walls',
+		image: '/images/plate-walls.jpg',
+		term: '— the vertical plane',
 		description:
-			'Stone polymer composite flooring — fully waterproof, firm underfoot and quiet, with a click-lock fit. Made for kitchens, baths and busy rooms.',
-		kinds: 'SPC Straight Plank · SPC Herringbone · Click-Lock · Fully Waterproof',
-		interest: 'Floorings',
-		scene: 'scene-stone',
-		darkPlate: true,
+			'Where a room finds its character. From the barely-there to the unmistakably ornate, made to your wall and your mood.',
+		kinds:
+			'PVC, WPC, CPC & Charcoal Panels · CPC & WPC Sheets · Indian & Imported Wallpapers · Customised Wallpapers & Canvas · French Mouldings',
+		scene: 'scene-clay',
+		darkPlate: false,
 		products: [
 			{
-				name: 'SPC, Straight Plank',
-				nameDe: 'SPC, gerade Diele',
-				description: 'Stone polymer composite flooring — fully waterproof, with a click-lock fit.',
-				descriptionDe: 'Stein-Polymer-Verbundboden — vollständig wasserfest, mit Klicksystem.',
-				image: '/images/spc.jpg',
-				price: '₹160',
+				name: 'Designer PVC, WPC, CPC & Charcoal Panels',
+				nameDe: 'Designer-Paneele aus PVC, WPC, CPC & Charcoal',
+				description: 'Fluted, louvered and textured wall panels in a wide range of designs and finishes.',
+				descriptionDe: 'Geriffelte, Lamellen- und Strukturpaneele in vielen Designs und Oberflächen.',
+				image: '/images/panelling.jpg',
+				price: '₹60 – ₹500',
 				unit: 'sq ft'
 			},
 			{
-				name: 'SPC, Herringbone',
-				nameDe: 'SPC, Fischgrät',
-				description: 'Stone polymer composite flooring laid in a herringbone pattern — waterproof, with character.',
-				descriptionDe: 'Stein-Polymer-Verbundboden im Fischgrätmuster — wasserfest, mit Charakter.',
-				image: '/images/spc.jpg',
-				price: '₹200',
+				name: 'CPC & WPC Sheets',
+				nameDe: 'CPC- & WPC-Platten',
+				description: 'Large-format sheets for clean, seamless wall cladding.',
+				descriptionDe: 'Großformatige Platten für eine saubere, fugenarme Wandverkleidung.',
+				image: '/images/sheets.jpg',
+				price: '₹150',
 				unit: 'sq ft'
+			},
+			{
+				name: 'Indian & Imported Wallpapers',
+				nameDe: 'Indische & importierte Tapeten',
+				description: 'Wallpapers from Indian and international collections — botanical, geometric, textured.',
+				descriptionDe: 'Tapeten aus indischen und internationalen Kollektionen — botanisch, geometrisch, strukturiert.',
+				image: '/images/wallpaper-designer.jpg',
+				price: '₹70',
+				unit: 'sq ft'
+			},
+			{
+				name: 'Customised Wallpapers & Canvas',
+				nameDe: 'Individuelle Tapeten & Leinwand',
+				description: 'Your artwork, photograph or pattern, printed to the exact wall — on wallpaper or canvas.',
+				descriptionDe: 'Ihr Motiv, Foto oder Muster, passgenau gedruckt — auf Tapete oder Leinwand.',
+				image: '/images/wallpaper-custom.jpg',
+				price: '₹100',
+				unit: 'sq ft'
+			},
+			{
+				name: 'French Mouldings',
+				nameDe: 'Französische Zierleisten',
+				description: 'Decorative wall mouldings for a classic, panelled look.',
+				descriptionDe: 'Dekorative Wandleisten für einen klassischen, kassettierten Look.',
+				image: '/images/mouldings.jpg',
+				price: '₹100',
+				unit: 'running ft'
 			}
 		]
 	}
